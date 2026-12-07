@@ -1,0 +1,950 @@
+Appointment ID,Client Name,Client Email,Schedule,Course,Appointment Date,Start Time,Length,Tutor,Location
+880003,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,ACCT2010,10/14/2025,12:00,1:30,J. Park,Online
+880004,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,ACCT2010 Sec 1,09/22/2025,17:30,60 min,L. Haddad,Online
+880007,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,10/24/2025,16:30,30 min,R. Tran,In Person
+880009,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010 Sec 1,09/29/2025,13:00,45 min,K. Mills,In Person
+880011,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,10/09/2025,15:30,0:45,L. Haddad,In Person
+880013,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/15/2025,18:30,1:30,K. Mills,Online
+880016,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 2,11/11/2025,9:00,90 min,L. Haddad,Online
+880017,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/21/2025,9:30,60 min,J. Park,Zoom
+880020,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,10/31/2025,10:00,60 min,M. Osei,In Person
+880021,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/10/2025,10:30,90 min,L. Haddad,In Person
+880024,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,11/17/2025,16:00,30 min,K. Mills,In Person
+880025,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,09/22/2025,13:30,1:00,S. Bauer,In Person
+880026,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,10/03/2025,12:00,45 min,A. Novak,Online
+880029,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,11/21/2025,13:30,30 min,A. Novak,In Person
+880032,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/04/2025,9:30,60 min,S. Bauer,Online
+880033,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,09/11/2025,12:00,45 min,S. Bauer,In Person
+880036,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 1,10/06/2025,11:30,90 min,R. Tran,In Person
+880038,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,10/21/2025,9:30,45 min,L. Haddad,Online
+880041,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,09/25/2025,17:00,90 min,L. Haddad,In Person
+880043,"Jensen, Dana",dana.jensen@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610,11/28/2025,17:00,60 min,R. Tran,In Person
+880046,"Jensen, Dana",dana.jensen@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-01,12/02/2025,17:00,1:00,S. Bauer,In Person
+880048,"Zimmerman, Dana",dana.zimmerman@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010,10/31/2025,16:00,90 min,M. Osei,F2F
+880051,"Petrov, Owen",owen.petrov@students.example.edu,Fall 2025 - Math & Science Lab,STAT2010,11/18/2025,15:00,60 min,K. Mills,In Person
+880054,"Petrov, Owen",owen.petrov@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-02,12/04/2025,13:30,60 min,M. Osei,In Person
+880057,"Garcia, Nia",nia.garcia@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/15/2025,19:00,0:30,S. Bauer,Online
+880060,"Garcia, Nia",nia.garcia@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/28/2025,9:00,60 min,T. Cole,In Person
+880062,"Banerjee, Will",will.banerjee@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210,09/15/2025,11:00,30 min,M. Osei,In Person
+880064,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210,10/28/2025,12:30,1:00,L. Haddad,In Person
+880065,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,Chem 1210,11/21/2025,17:00,30 min,K. Mills,F2F
+880066,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,10/31/2025,17:00,30 min,S. Bauer,In Person
+880069,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,09/17/2025,9:00,60 min,A. Novak,In Person
+880071,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,09/12/2025,18:30,0:30,A. Novak,In Person
+880074,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,11/21/2025,13:30,0:45,J. Park,In Person
+880077,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610,10/01/2025,18:00,60 min,J. Park,Online
+880079,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,10/02/2025,14:00,30 min,S. Bauer,Online
+880082,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,10/15/2025,15:30,60 min,J. Park,Online
+880084,"Huang, Yara",yara.huang@students.example.edu,Fall 2025 - Learning Commons,PSYC1010 Sec 1,10/03/2025,14:30,1:00,T. Cole,F2F
+880086,"Alvarez, Eli",eli.alvarez@students.example.edu,Fall 2025 - Learning Commons,Acct 2010,11/03/2025,13:30,90 min,L. Haddad,Zoom
+880087,"Whitfield, Wen",wen.whitfield@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-01,10/20/2025,16:00,45 min,J. Park,In Person
+880090,"Whitfield, Wen",wen.whitfield@students.example.edu,Fall 2025 - Learning Commons,Engl 1010,10/07/2025,10:00,1:00,R. Tran,Online
+880092,"Ortega, Xavier",xavier.ortega@students.example.edu,Fall 2025 - Learning Commons,ECON 2020-01,09/10/2025,14:30,0:45,J. Park,F2F
+880094,"Ortega, Xavier",xavier.ortega@students.example.edu,Fall 2025 - Learning Commons,Econ 2020,11/03/2025,9:30,45 min,L. Haddad,In Person
+880096,"Underwood, Grace",grace.underwood@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/21/2025,16:00,45 min,L. Haddad,In Person
+880098,"Underwood, Grace",grace.underwood@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-01,10/07/2025,19:30,0:45,L. Haddad,In Person
+880101,"Underwood, Grace",grace.underwood@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-01,09/19/2025,9:30,60 min,K. Mills,Zoom
+880102,"Underwood, Grace",grace.underwood@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 1,10/02/2025,11:00,60 min,A. Novak,In Person
+880105,"Garcia, Victor",victor.garcia@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,11/14/2025,13:00,90 min,T. Cole,In Person
+880108,"Garcia, Victor",victor.garcia@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,09/12/2025,14:30,1:00,R. Tran,In Person
+880110,"Rossi, Omar",omar.rossi@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010,09/09/2025,15:30,30 min,A. Novak,In Person
+880111,"Whitfield, Theo",theo.whitfield@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-02,10/23/2025,15:30,1:00,L. Haddad,In Person
+880114,"Sato, Fatima",fatima.sato@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,12/04/2025,17:30,60 min,S. Bauer,Online
+880116,"Yilmaz, Isla",isla.yilmaz@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-01,09/10/2025,14:00,1:30,K. Mills,Online
+880118,"Yilmaz, Isla",isla.yilmaz@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 1,11/27/2025,11:00,0:45,T. Cole,In Person
+880119,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,11/14/2025,18:00,45 min,R. Tran,Online
+880120,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010,11/18/2025,15:00,60 min,A. Novak,In Person
+880121,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,12/02/2025,11:00,1:00,A. Novak,In Person
+880123,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,10/10/2025,17:00,45 min,M. Osei,In Person
+880124,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,11/07/2025,10:30,60 min,A. Novak,In Person
+880126,"Takahashi, Wen",wen.takahashi@students.example.edu,Fall 2025 - Learning Commons,ENGL 1010-01,11/03/2025,9:30,0:45,S. Bauer,In Person
+880127,"Takahashi, Wen",wen.takahashi@students.example.edu,Fall 2025 - Learning Commons,ENGL1010,10/24/2025,13:00,0:45,S. Bauer,In Person
+880128,"Zimmerman, Priya",priya.zimmerman@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,09/18/2025,15:30,60 min,K. Mills,In Person
+880130,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-03,10/22/2025,14:30,90 min,J. Park,Online
+880131,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-03,11/10/2025,19:30,30 min,K. Mills,F2F
+880133,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 3,11/24/2025,17:30,45 min,K. Mills,In Person
+880135,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 3,11/14/2025,9:30,45 min,S. Bauer,In Person
+880138,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 3,09/08/2025,9:30,90 min,M. Osei,F2F
+880141,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 1,09/19/2025,19:00,60 min,J. Park,In Person
+880143,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,09/15/2025,14:30,1:00,L. Haddad,F2F
+880144,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 1,12/05/2025,12:30,0:45,T. Cole,Online
+880147,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,11/10/2025,18:00,60 min,R. Tran,In Person
+880148,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,11/11/2025,19:30,60 min,K. Mills,In Person
+880149,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,11/04/2025,10:30,60 min,S. Bauer,In Person
+880150,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,11/14/2025,15:30,60 min,K. Mills,In Person
+880152,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/10/2025,17:30,45 min,T. Cole,In Person
+880155,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,10/07/2025,10:00,0:30,S. Bauer,Online
+880156,"Jovanovic, Ben",ben.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,09/12/2025,9:00,60 min,L. Haddad,In Person
+880157,"Jovanovic, Ben",ben.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,10/17/2025,18:30,1:30,T. Cole,F2F
+880158,"Alvarez, Maya",maya.alvarez@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 1,10/09/2025,13:30,45 min,M. Osei,Online
+880160,"Whitfield, Carla",carla.whitfield@students.example.edu,Fall 2025 - Learning Commons,Ccis 2310,10/09/2025,13:30,45 min,R. Tran,In Person
+880161,"Ellison, Owen",owen.ellison@students.example.edu,Fall 2025 - Learning Commons,ACCT 2010-01,09/29/2025,18:00,90 min,A. Novak,In Person
+880164,"Ellison, Owen",owen.ellison@students.example.edu,Fall 2025 - Learning Commons,ACCT 2010-01,11/28/2025,18:00,1:00,S. Bauer,In Person
+880166,"Ellison, Owen",owen.ellison@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,11/19/2025,17:30,90 min,M. Osei,In Person
+880167,"Ellison, Owen",owen.ellison@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,10/24/2025,10:00,1:30,J. Park,In Person
+880168,"Ellison, Owen",owen.ellison@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010,11/27/2025,10:00,60 min,J. Park,In Person
+880171,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,Math 1110,11/28/2025,18:30,60 min,J. Park,F2F
+880174,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110,09/09/2025,12:00,1:00,M. Osei,In Person
+880177,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/10/2025,18:00,60 min,L. Haddad,In Person
+880178,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,11/18/2025,11:30,60 min,A. Novak,In Person
+880181,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,09/15/2025,11:00,60 min,L. Haddad,In Person
+880183,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,11/07/2025,12:30,30 min,R. Tran,F2F
+880185,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 1,09/09/2025,16:30,60 min,R. Tran,In Person
+880188,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,09/15/2025,12:30,30 min,A. Novak,Online
+880189,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/10/2025,12:30,60 min,M. Osei,In Person
+880192,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-01,11/04/2025,14:30,60 min,R. Tran,In Person
+880193,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-01,09/25/2025,16:30,60 min,R. Tran,In Person
+880196,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,10/01/2025,14:30,1:00,S. Bauer,In Person
+880199,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2025 - Learning Commons,ENGL 1010-02,10/03/2025,13:30,60 min,R. Tran,Online
+880200,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2025 - Learning Commons,Engl 1010,10/31/2025,16:00,30 min,L. Haddad,In Person
+880203,"Vasquez, Xavier",xavier.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,10/17/2025,11:00,60 min,L. Haddad,In Person
+880205,"Vasquez, Xavier",xavier.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,11/28/2025,19:00,1:00,A. Novak,Zoom
+880206,"Lopez, Paige",paige.lopez@students.example.edu,Fall 2025 - Learning Commons,ENGL 1010-02,11/26/2025,16:30,60 min,K. Mills,Zoom
+880209,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,11/21/2025,17:30,60 min,M. Osei,In Person
+880211,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,09/18/2025,14:00,1:00,L. Haddad,Online
+880214,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,12/05/2025,19:30,60 min,K. Mills,Zoom
+880215,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,11/12/2025,14:30,1:00,K. Mills,Online
+880216,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,12/01/2025,11:30,60 min,K. Mills,Online
+880217,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,12/04/2025,13:00,45 min,J. Park,In Person
+880219,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,09/29/2025,16:00,45 min,S. Bauer,Online
+880220,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,12/05/2025,11:00,90 min,A. Novak,In Person
+880223,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,STAT2010 Sec 1,11/20/2025,13:00,60 min,T. Cole,In Person
+880225,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,10/31/2025,14:30,0:45,L. Haddad,In Person
+880227,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,11/24/2025,15:30,0:45,S. Bauer,In Person
+880228,"Castillo, Hiro",hiro.castillo2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 2,10/10/2025,12:30,60 min,T. Cole,In Person
+880231,"Castillo, Hiro",hiro.castillo2@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-02,11/28/2025,19:00,60 min,R. Tran,Online
+880232,"Castillo, Hiro",hiro.castillo2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 2,09/17/2025,16:30,45 min,M. Osei,In Person
+880234,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 1,09/23/2025,15:00,90 min,S. Bauer,In Person
+880237,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 1,09/26/2025,19:00,1:00,S. Bauer,In Person
+880239,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,09/17/2025,9:00,1:00,J. Park,In Person
+880242,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,10/24/2025,17:00,60 min,J. Park,In Person
+880245,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,11/17/2025,15:30,60 min,S. Bauer,Online
+880246,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,10/17/2025,17:00,60 min,A. Novak,In Person
+880249,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 1,10/03/2025,19:30,45 min,T. Cole,In Person
+880250,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,10/27/2025,14:30,60 min,L. Haddad,In Person
+880252,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 1,10/09/2025,9:30,45 min,A. Novak,In Person
+880253,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 1,10/22/2025,17:30,60 min,S. Bauer,F2F
+880256,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2025 - Learning Commons,ECON 2020-01,09/12/2025,17:00,45 min,R. Tran,Online
+880258,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2025 - Learning Commons,ECON 2020-01,11/26/2025,10:30,30 min,T. Cole,In Person
+880261,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2025 - Learning Commons,Econ 2020,09/18/2025,13:30,45 min,K. Mills,In Person
+880264,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2025 - Learning Commons,Econ 2020,12/05/2025,12:30,45 min,A. Novak,In Person
+880267,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2025 - Learning Commons,Econ 2020,09/12/2025,12:00,30 min,A. Novak,Online
+880268,"Petrov, Alex",alex.petrov@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210,10/10/2025,10:00,45 min,K. Mills,In Person
+880271,"Petrov, Alex",alex.petrov@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/05/2025,9:30,45 min,J. Park,In Person
+880272,"Jovanovic, Val",val.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-02,11/27/2025,19:30,1:00,A. Novak,Online
+880273,"Jovanovic, Val",val.jovanovic@students.example.edu,Fall 2025 - Learning Commons,PSYC 1010-02,11/21/2025,12:30,60 min,R. Tran,In Person
+880274,"Jensen, Jade",jade.jensen@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-02,12/04/2025,13:00,30 min,A. Novak,In Person
+880275,"Garcia, Hana",hana.garcia@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,11/25/2025,10:30,60 min,A. Novak,Online
+880276,"Garcia, Hana",hana.garcia@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010 Sec 1,12/05/2025,17:00,60 min,L. Haddad,In Person
+880277,"Jovanovic, Grace",grace.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,09/11/2025,14:00,1:00,S. Bauer,Online
+880278,"Jovanovic, Grace",grace.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,10/24/2025,9:30,90 min,T. Cole,In Person
+880281,"Jovanovic, Grace",grace.jovanovic@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 1,12/05/2025,10:30,60 min,A. Novak,In Person
+880283,"Ellison, Zoe",zoe.ellison@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,09/15/2025,13:30,60 min,A. Novak,Online
+880286,"Ellison, Zoe",zoe.ellison@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,12/02/2025,16:30,60 min,T. Cole,F2F
+880287,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-02,10/10/2025,16:00,60 min,J. Park,In Person
+880288,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 2,10/13/2025,9:30,1:00,T. Cole,F2F
+880289,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 2,10/06/2025,15:00,0:30,M. Osei,Online
+880290,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,11/26/2025,14:30,30 min,J. Park,In Person
+880291,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,11/12/2025,9:30,60 min,J. Park,In Person
+880293,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,10/24/2025,19:00,60 min,S. Bauer,In Person
+880295,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,10/03/2025,17:00,60 min,T. Cole,In Person
+880296,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,12/05/2025,10:00,90 min,T. Cole,Online
+880298,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,09/29/2025,16:30,60 min,M. Osei,In Person
+880301,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,10/07/2025,15:00,60 min,R. Tran,Online
+880304,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 1,09/08/2025,19:30,90 min,J. Park,In Person
+880305,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610,10/24/2025,11:00,30 min,L. Haddad,F2F
+880307,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,11/12/2025,14:00,30 min,L. Haddad,Online
+880309,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 1,10/31/2025,12:00,0:30,S. Bauer,In Person
+880311,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,09/30/2025,17:00,0:45,L. Haddad,Zoom
+880314,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/30/2025,14:30,90 min,K. Mills,In Person
+880316,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,09/26/2025,18:00,45 min,T. Cole,Zoom
+880319,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,11/11/2025,13:00,90 min,S. Bauer,Online
+880321,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,09/12/2025,11:00,60 min,T. Cole,Online
+880324,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,11/17/2025,10:30,45 min,A. Novak,In Person
+880326,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/01/2025,10:00,60 min,S. Bauer,In Person
+880329,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 1,10/24/2025,19:00,90 min,A. Novak,In Person
+880331,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,10/22/2025,16:00,60 min,R. Tran,In Person
+880332,"Patel, Ivan",ivan.patel@students.example.edu,Fall 2025 - Learning Commons,CCIS 2310-01,09/12/2025,14:30,90 min,L. Haddad,In Person
+880333,"Kim, Ivan",ivan.kim@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010 Sec 1,11/21/2025,12:30,90 min,L. Haddad,In Person
+880336,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,PSYC 1010-01,09/12/2025,13:30,60 min,S. Bauer,In Person
+880338,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,PSYC 1010-01,09/23/2025,12:30,60 min,S. Bauer,Online
+880340,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,PSYC 1010-01,10/13/2025,14:30,0:45,S. Bauer,In Person
+880342,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,Psyc 1010,09/18/2025,16:30,90 min,L. Haddad,Online
+880344,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,PSYC1010 Sec 1,11/07/2025,19:00,90 min,S. Bauer,In Person
+880346,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-03,09/12/2025,18:30,90 min,R. Tran,In Person
+880348,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-03,10/29/2025,15:00,0:45,R. Tran,In Person
+880350,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110,11/17/2025,14:30,0:30,K. Mills,Online
+880351,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/10/2025,11:00,30 min,R. Tran,In Person
+880353,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/03/2025,16:30,60 min,M. Osei,In Person
+880354,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,10/27/2025,12:30,90 min,A. Novak,Zoom
+880357,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,11/06/2025,13:00,1:00,M. Osei,In Person
+880358,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,STAT2010,11/26/2025,15:00,60 min,S. Bauer,In Person
+880360,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,STAT2010,11/07/2025,11:30,90 min,M. Osei,Online
+880363,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,10/14/2025,14:00,30 min,J. Park,In Person
+880364,"Ortega, Reza",reza.ortega@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,10/14/2025,13:30,45 min,J. Park,Online
+880367,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,12/03/2025,16:00,90 min,L. Haddad,In Person
+880368,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,09/12/2025,19:00,60 min,T. Cole,Online
+880370,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,10/10/2025,15:30,45 min,K. Mills,In Person
+880371,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/31/2025,14:30,60 min,M. Osei,In Person
+880373,"Jovanovic, Owen",owen.jovanovic2@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 1,12/04/2025,13:00,60 min,R. Tran,In Person
+880375,"Huang, Wen",wen.huang@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,12/02/2025,9:30,90 min,L. Haddad,Online
+880378,"Huang, Wen",wen.huang@students.example.edu,Fall 2025 - Math & Science Lab,Chem 1210,09/12/2025,16:30,30 min,T. Cole,Online
+880380,"Sato, Will",will.sato@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/06/2025,10:30,60 min,L. Haddad,In Person
+880382,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 2,10/24/2025,10:30,90 min,K. Mills,Online
+880384,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 2,09/25/2025,17:30,60 min,R. Tran,In Person
+880386,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,10/03/2025,18:30,45 min,L. Haddad,In Person
+880389,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,09/19/2025,14:30,45 min,A. Novak,In Person
+880390,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,11/14/2025,9:30,60 min,L. Haddad,In Person
+880392,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Learning Commons,ACCT2010 Sec 2,10/31/2025,18:00,60 min,L. Haddad,In Person
+880394,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Learning Commons,ACCT2010,10/17/2025,17:30,90 min,L. Haddad,Online
+880397,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Learning Commons,ACCT2010,11/21/2025,19:00,90 min,M. Osei,In Person
+880398,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Learning Commons,ACCT2010 Sec 2,10/09/2025,16:00,45 min,A. Novak,In Person
+880401,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Learning Commons,Acct 2010,09/16/2025,9:00,60 min,S. Bauer,Zoom
+880402,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,Phys 2010,11/05/2025,10:00,1:00,S. Bauer,In Person
+880403,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010,11/17/2025,12:00,60 min,S. Bauer,In Person
+880406,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,PHYS2010 Sec 1,10/14/2025,15:30,90 min,T. Cole,Online
+880407,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,10/17/2025,18:00,45 min,L. Haddad,In Person
+880410,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,10/22/2025,11:30,60 min,L. Haddad,In Person
+880411,"Silva, Maya",maya.silva@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,10/03/2025,13:00,60 min,A. Novak,In Person
+880414,"Silva, Maya",maya.silva@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,12/02/2025,17:00,45 min,M. Osei,F2F
+880415,"Brennan, Isla",isla.brennan@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,11/11/2025,18:00,1:30,M. Osei,In Person
+880416,"Brennan, Isla",isla.brennan@students.example.edu,Fall 2025 - Math & Science Lab,PHYS 2010-01,10/20/2025,13:30,0:45,A. Novak,Online
+880418,"Petrov, Tara",tara.petrov@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,11/13/2025,18:30,60 min,A. Novak,In Person
+880421,"Petrov, Tara",tara.petrov@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,09/22/2025,18:00,30 min,J. Park,F2F
+880423,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,Math 1110,10/02/2025,19:30,60 min,A. Novak,In Person
+880425,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/03/2025,14:00,60 min,T. Cole,In Person
+880427,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/14/2025,11:00,30 min,L. Haddad,Online
+880429,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Learning Commons,CCIS1510,09/10/2025,10:30,0:30,A. Novak,In Person
+880431,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,09/19/2025,15:00,30 min,A. Novak,F2F
+880433,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,09/29/2025,11:30,0:30,A. Novak,In Person
+880435,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,09/15/2025,15:30,60 min,J. Park,In Person
+880438,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,09/15/2025,17:00,1:00,R. Tran,In Person
+880440,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,10/10/2025,12:30,30 min,L. Haddad,Online
+880441,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,10/23/2025,9:00,0:30,A. Novak,Online
+880442,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,09/18/2025,9:30,1:00,K. Mills,In Person
+880445,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,09/30/2025,17:00,60 min,M. Osei,In Person
+880448,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610,11/07/2025,10:30,1:00,L. Haddad,In Person
+880450,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,12/01/2025,14:30,1:30,K. Mills,In Person
+880452,"Kim, Theo",theo.kim@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,11/21/2025,17:30,60 min,A. Novak,Online
+880454,"Lopez, Isla",isla.lopez@students.example.edu,Fall 2025 - Math & Science Lab,Chem 1210,09/26/2025,10:00,60 min,R. Tran,In Person
+880457,"Lopez, Isla",isla.lopez@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,09/19/2025,14:30,1:00,R. Tran,In Person
+880459,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,Ccis 2310,10/27/2025,9:00,0:45,T. Cole,F2F
+880462,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,Ccis 2310,11/07/2025,14:30,1:00,K. Mills,In Person
+880465,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,Ccis 2310,10/31/2025,9:30,60 min,L. Haddad,Online
+880467,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610 Sec 2,10/01/2025,10:00,1:30,A. Novak,Online
+880469,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,10/09/2025,9:30,45 min,S. Bauer,In Person
+880471,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,09/25/2025,15:30,60 min,A. Novak,In Person
+880474,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,09/11/2025,11:30,1:00,J. Park,In Person
+880476,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,ECON2020,09/12/2025,11:00,60 min,R. Tran,In Person
+880478,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,ECON2020 Sec 1,11/06/2025,18:00,0:45,K. Mills,In Person
+880480,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,ECON 2020-01,10/06/2025,10:30,60 min,M. Osei,In Person
+880483,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,ENGL1010,10/03/2025,15:30,0:45,J. Park,F2F
+880486,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2025 - Learning Commons,Engl 1010,11/20/2025,13:00,1:00,M. Osei,In Person
+880488,"Holloway, Wen",wen.holloway@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-01,12/05/2025,18:00,1:00,M. Osei,In Person
+880489,"Holloway, Wen",wen.holloway@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-01,10/06/2025,14:00,45 min,S. Bauer,In Person
+880491,"Delgado, Zane",zane.delgado@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 2,11/28/2025,13:30,1:00,R. Tran,In Person
+880493,"Petrov, Tara",tara.petrov2@students.example.edu,Fall 2025 - Learning Commons,Econ 2020,10/01/2025,12:30,60 min,M. Osei,F2F
+880494,"Patel, Sofia",sofia.patel2@students.example.edu,Fall 2025 - Learning Commons,ACCT2010,10/09/2025,12:30,30 min,J. Park,In Person
+880495,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,10/13/2025,10:00,60 min,T. Cole,In Person
+880498,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,11/21/2025,18:00,60 min,J. Park,Online
+880500,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2025 - Math & Science Lab,Math 1110,10/01/2025,16:00,90 min,J. Park,In Person
+880501,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-03,10/10/2025,12:30,30 min,S. Bauer,In Person
+880504,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-03,11/28/2025,15:30,45 min,T. Cole,Online
+880507,"Vasquez, Theo",theo.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610,10/31/2025,9:30,0:45,K. Mills,In Person
+880510,"Vasquez, Theo",theo.vasquez@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,09/19/2025,18:30,30 min,T. Cole,In Person
+880511,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,CHEM1210 Sec 1,09/11/2025,12:30,60 min,M. Osei,Zoom
+880513,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,Chem 1210,12/05/2025,12:00,1:00,A. Novak,In Person
+880515,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Learning Commons,Acct 2010,11/19/2025,19:00,30 min,S. Bauer,In Person
+880518,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Learning Commons,ECON 2020-01,09/26/2025,18:30,1:00,A. Novak,In Person
+880520,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Learning Commons,ECON 2020-01,09/26/2025,12:00,45 min,A. Novak,F2F
+880521,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 2,10/23/2025,13:30,45 min,L. Haddad,In Person
+880523,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110,09/23/2025,15:30,60 min,J. Park,In Person
+880524,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,Math 1110,11/07/2025,12:00,1:00,K. Mills,Online
+880525,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-02,09/16/2025,10:30,1:30,T. Cole,In Person
+880526,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110,10/01/2025,16:30,30 min,L. Haddad,In Person
+880528,"Nguyen, Gabe",gabe.nguyen@students.example.edu,Fall 2025 - Math & Science Lab,Math 1510,11/28/2025,19:00,60 min,R. Tran,Online
+880530,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 1,11/11/2025,14:30,30 min,T. Cole,In Person
+880532,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,11/21/2025,15:00,30 min,M. Osei,In Person
+880535,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,12/01/2025,15:30,1:00,T. Cole,In Person
+880536,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,10/31/2025,19:30,90 min,T. Cole,Online
+880537,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Math & Science Lab,CHEM 1210-01,09/26/2025,11:00,90 min,M. Osei,In Person
+880539,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,12/03/2025,15:00,0:45,A. Novak,In Person
+880542,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-01,11/13/2025,15:00,1:00,L. Haddad,In Person
+880543,"Xu, Uma",uma.xu@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-01,11/21/2025,13:30,1:00,S. Bauer,In Person
+880544,"Xu, Uma",uma.xu@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 1,10/13/2025,13:30,1:30,R. Tran,In Person
+880545,"Fischer, Lena",lena.fischer@students.example.edu,Fall 2025 - Math & Science Lab,Math 1110,09/19/2025,16:30,60 min,K. Mills,In Person
+880547,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,12/02/2025,15:00,60 min,T. Cole,In Person
+880550,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510,11/06/2025,10:30,90 min,M. Osei,In Person
+880551,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,10/09/2025,11:30,60 min,S. Bauer,In Person
+880553,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,BIOL1610,10/17/2025,18:30,60 min,J. Park,In Person
+880555,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,10/29/2025,12:00,0:45,R. Tran,Online
+880557,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,12/02/2025,18:00,30 min,R. Tran,In Person
+880560,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-02,09/16/2025,14:30,60 min,M. Osei,Zoom
+880562,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,Stat 2010,10/23/2025,12:00,1:00,T. Cole,In Person
+880563,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,STAT 2010-01,11/21/2025,14:30,45 min,K. Mills,In Person
+880564,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,Stat 2010,09/12/2025,10:00,60 min,J. Park,Online
+880566,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2025 - Math & Science Lab,Stat 2010,10/16/2025,12:30,45 min,A. Novak,In Person
+880568,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2025 - Learning Commons,ACCT2010 Sec 2,12/04/2025,11:30,60 min,M. Osei,Online
+880570,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2025 - Learning Commons,Acct 2010,11/05/2025,12:30,60 min,T. Cole,In Person
+880572,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2025 - Learning Commons,ACCT 2010-02,10/27/2025,16:30,1:00,K. Mills,Online
+880574,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2025 - Learning Commons,Acct 2010,12/05/2025,11:00,90 min,A. Novak,In Person
+880577,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2025 - Learning Commons,ACCT 2010-02,11/14/2025,12:30,45 min,M. Osei,In Person
+880579,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,09/19/2025,18:30,45 min,S. Bauer,In Person
+880580,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,Biol 1610,10/24/2025,16:30,60 min,K. Mills,Zoom
+880581,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,BIOL 1610-01,11/20/2025,10:00,60 min,S. Bauer,In Person
+880584,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,09/22/2025,15:30,30 min,R. Tran,In Person
+880587,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1510-02,10/27/2025,9:00,90 min,M. Osei,Online
+880589,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,MATH1110 Sec 1,11/28/2025,12:30,90 min,T. Cole,In Person
+880590,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-01,10/01/2025,14:00,45 min,S. Bauer,Online
+880591,"Lopez, Carla",carla.lopez@students.example.edu,Fall 2025 - Learning Commons,Ccis 2310,10/17/2025,19:30,60 min,S. Bauer,Online
+880592,"Iverson, Paige",paige.iverson@students.example.edu,Fall 2025 - Math & Science Lab,Chem 1210,09/12/2025,10:00,60 min,S. Bauer,In Person
+880593,"Jensen, Reza",reza.jensen@students.example.edu,Fall 2025 - Math & Science Lab,Math 1110,09/30/2025,19:30,45 min,J. Park,In Person
+880595,"Jensen, Reza",reza.jensen@students.example.edu,Fall 2025 - Math & Science Lab,MATH 1110-01,10/08/2025,10:00,30 min,K. Mills,In Person
+880597,"Nguyen, Jade",jade.nguyen@students.example.edu,Fall 2025 - Math & Science Lab,MATH1510 Sec 2,10/24/2025,19:00,90 min,S. Bauer,In Person
+880598,"Jensen, Victor",victor.jensen@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,09/16/2025,11:00,1:00,L. Haddad,In Person
+880601,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2025 - Learning Commons,CCIS1510 Sec 2,09/25/2025,13:00,60 min,J. Park,Online
+880602,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2025 - Learning Commons,CCIS 1510-02,11/06/2025,19:00,90 min,M. Osei,In Person
+880605,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,09/19/2025,15:00,60 min,M. Osei,In Person
+880608,"Ekwueme, Jade",jade.ekwueme@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,05/01/2026,9:00,30 min,A. Novak,In Person
+880609,"Ekwueme, Jade",jade.ekwueme@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,03/18/2026,13:30,0:45,R. Tran,In Person
+880611,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,03/26/2026,14:00,45 min,M. Osei,Online
+880614,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510,04/14/2026,15:30,30 min,R. Tran,Online
+880616,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,04/30/2026,12:00,60 min,R. Tran,In Person
+880618,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,04/24/2026,12:00,60 min,J. Park,In Person
+880621,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,04/10/2026,9:30,1:00,S. Bauer,Online
+880623,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,04/21/2026,18:00,60 min,A. Novak,Online
+880625,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,04/08/2026,13:30,1:30,L. Haddad,F2F
+880626,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,03/27/2026,9:00,30 min,L. Haddad,In Person
+880628,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,03/13/2026,16:30,1:00,R. Tran,Online
+880631,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,BIOL1610 Sec 2,01/26/2026,9:30,60 min,K. Mills,Online
+880634,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,BIOL 1610-02,02/27/2026,15:00,60 min,S. Bauer,F2F
+880635,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,BIOL 1610-02,02/13/2026,10:00,30 min,J. Park,In Person
+880636,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-03,03/05/2026,15:00,60 min,L. Haddad,In Person
+880638,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-03,02/25/2026,15:30,45 min,M. Osei,In Person
+880641,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,02/27/2026,16:00,90 min,M. Osei,In Person
+880644,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110,03/27/2026,18:30,60 min,S. Bauer,In Person
+880647,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,02/24/2026,12:00,30 min,K. Mills,In Person
+880648,"Patel, Noah",noah.patel@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,03/04/2026,14:00,60 min,S. Bauer,In Person
+880649,"Garcia, Maya",maya.garcia@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110 Sec 1,04/01/2026,15:00,60 min,J. Park,In Person
+880652,"Garcia, Maya",maya.garcia@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,02/03/2026,11:00,60 min,K. Mills,Online
+880654,"Garcia, Maya",maya.garcia@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,04/10/2026,16:00,60 min,M. Osei,In Person
+880657,"Garcia, Maya",maya.garcia@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-01,03/03/2026,15:30,45 min,T. Cole,F2F
+880658,"Jensen, Dana",dana.jensen@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,03/13/2026,10:00,60 min,A. Novak,In Person
+880659,"Jensen, Dana",dana.jensen@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,02/13/2026,13:30,60 min,T. Cole,Online
+880661,"Jensen, Dana",dana.jensen@students.example.edu,Spring 2026 - Learning Commons,CCIS1510 Sec 2,05/01/2026,11:00,1:00,K. Mills,In Person
+880664,"Jovanovic, Rosa",rosa.jovanovic@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/20/2026,15:30,30 min,J. Park,Online
+880665,"Jovanovic, Rosa",rosa.jovanovic@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/25/2026,10:30,90 min,A. Novak,Online
+880666,"Jovanovic, Rosa",rosa.jovanovic@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-01,04/24/2026,18:30,0:45,T. Cole,F2F
+880669,"Jovanovic, Rosa",rosa.jovanovic@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-01,03/06/2026,11:00,0:30,M. Osei,In Person
+880670,"Lopez, Jade",jade.lopez@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,02/18/2026,15:30,90 min,M. Osei,Zoom
+880671,"Lopez, Jade",jade.lopez@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,04/14/2026,9:30,0:45,A. Novak,Online
+880673,"Lopez, Jade",jade.lopez@students.example.edu,Spring 2026 - Learning Commons,Psyc 1010,05/01/2026,10:00,90 min,L. Haddad,Online
+880674,"Lopez, Jade",jade.lopez@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,02/06/2026,13:30,0:45,M. Osei,Zoom
+880676,"Reyes, Val",val.reyes@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-01,02/23/2026,13:00,30 min,J. Park,Online
+880677,"Sato, Reza",reza.sato@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,03/10/2026,15:00,1:00,A. Novak,In Person
+880679,"Sato, Reza",reza.sato@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,03/23/2026,13:00,90 min,T. Cole,In Person
+880681,"Sato, Reza",reza.sato@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,03/11/2026,17:30,1:00,S. Bauer,In Person
+880684,"Sato, Reza",reza.sato@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,03/27/2026,9:00,1:00,K. Mills,Online
+880686,"Sato, Reza",reza.sato@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,03/20/2026,19:00,90 min,A. Novak,In Person
+880689,"Delgado, Caleb",caleb.delgado@students.example.edu,Spring 2026 - Math & Science Lab,Stat 2010,03/27/2026,14:00,0:30,T. Cole,Online
+880690,"Delgado, Caleb",caleb.delgado@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,05/01/2026,18:30,60 min,S. Bauer,F2F
+880692,"Delgado, Caleb",caleb.delgado@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010,02/20/2026,12:30,1:30,T. Cole,Online
+880694,"Delgado, Caleb",caleb.delgado@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010 Sec 1,03/03/2026,10:00,90 min,A. Novak,Online
+880696,"Huang, Yara",yara.huang@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,05/01/2026,15:30,1:00,S. Bauer,In Person
+880697,"Ortega, Will",will.ortega@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,04/17/2026,17:00,0:30,J. Park,Online
+880699,"Ortega, Will",will.ortega@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,03/24/2026,17:30,90 min,T. Cole,Online
+880700,"Banerjee, Reza",reza.banerjee@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,04/28/2026,9:00,0:45,K. Mills,In Person
+880703,"Underwood, Grace",grace.underwood@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/11/2026,16:00,90 min,J. Park,F2F
+880704,"Underwood, Grace",grace.underwood@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-02,04/03/2026,13:00,30 min,S. Bauer,In Person
+880705,"Ekwueme, Rosa",rosa.ekwueme@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,03/19/2026,12:00,90 min,K. Mills,In Person
+880708,"Jovanovic, Luis",luis.jovanovic@students.example.edu,Spring 2026 - Learning Commons,ACCT2010 Sec 1,04/20/2026,16:00,0:30,T. Cole,Online
+880709,"Jovanovic, Luis",luis.jovanovic@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,02/06/2026,15:00,60 min,A. Novak,Zoom
+880710,"Rossi, Omar",omar.rossi@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,03/03/2026,17:00,45 min,A. Novak,Online
+880711,"Rossi, Omar",omar.rossi@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,05/01/2026,12:30,0:30,R. Tran,In Person
+880712,"Rossi, Omar",omar.rossi@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,01/26/2026,9:30,60 min,K. Mills,In Person
+880715,"Whitfield, Theo",theo.whitfield@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,04/03/2026,15:00,90 min,R. Tran,In Person
+880716,"Castillo, Alex",alex.castillo@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,02/24/2026,19:00,1:00,R. Tran,F2F
+880717,"Yilmaz, Isla",isla.yilmaz@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,04/24/2026,16:30,60 min,R. Tran,F2F
+880718,"Yilmaz, Isla",isla.yilmaz@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,02/09/2026,9:00,1:00,J. Park,Online
+880719,"Silva, Ben",ben.silva@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,02/27/2026,9:00,60 min,S. Bauer,Online
+880722,"Silva, Ben",ben.silva@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,03/02/2026,17:30,30 min,K. Mills,Online
+880725,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Spring 2026 - Learning Commons,Psyc 1010,02/13/2026,16:30,60 min,R. Tran,In Person
+880728,"Ibrahim, Caleb",caleb.ibrahim@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,04/10/2026,9:30,0:30,L. Haddad,Online
+880729,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,ENGL 1010-03,03/13/2026,14:00,0:45,T. Cole,In Person
+880730,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,ENGL1010 Sec 3,02/27/2026,15:00,45 min,J. Park,In Person
+880732,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,ENGL 1010-03,05/01/2026,12:30,60 min,L. Haddad,F2F
+880733,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,01/26/2026,13:00,90 min,A. Novak,Online
+880734,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010,04/21/2026,11:30,30 min,T. Cole,In Person
+880735,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010 Sec 1,04/17/2026,12:00,1:00,S. Bauer,Online
+880738,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,02/13/2026,9:30,1:00,S. Bauer,In Person
+880739,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,03/19/2026,13:30,90 min,L. Haddad,In Person
+880740,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,04/02/2026,10:30,45 min,M. Osei,In Person
+880742,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,ACCT 2010-01,04/23/2026,12:00,60 min,M. Osei,Online
+880744,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,04/03/2026,14:30,0:45,S. Bauer,Online
+880746,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Learning Commons,ACCT2010,03/20/2026,16:30,30 min,T. Cole,In Person
+880748,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210,03/11/2026,14:30,60 min,M. Osei,In Person
+880749,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,01/30/2026,11:30,60 min,T. Cole,In Person
+880750,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210,01/30/2026,19:00,1:00,K. Mills,F2F
+880752,"Ortega, Kofi",kofi.ortega@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-01,03/24/2026,9:00,60 min,T. Cole,Online
+880754,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,03/09/2026,14:30,60 min,M. Osei,In Person
+880756,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,03/20/2026,17:30,45 min,M. Osei,In Person
+880758,"Banerjee, Alex",alex.banerjee@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,04/10/2026,14:00,0:30,J. Park,In Person
+880761,"Fischer, Dana",dana.fischer@students.example.edu,Spring 2026 - Learning Commons,ACCT2010,02/17/2026,13:00,60 min,S. Bauer,F2F
+880764,"Patel, Elena",elena.patel@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,04/10/2026,15:30,60 min,L. Haddad,In Person
+880765,"Ellison, Owen",owen.ellison@students.example.edu,Spring 2026 - Math & Science Lab,BIOL 1610-02,02/27/2026,13:00,60 min,M. Osei,In Person
+880768,"Iverson, Jade",jade.iverson@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110 Sec 3,02/27/2026,19:30,90 min,R. Tran,Online
+880771,"Iverson, Jade",jade.iverson@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110 Sec 3,03/11/2026,11:30,60 min,S. Bauer,In Person
+880774,"Vasquez, Xavier",xavier.vasquez@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,04/24/2026,10:00,1:00,M. Osei,In Person
+880776,"Lopez, Paige",paige.lopez@students.example.edu,Spring 2026 - Learning Commons,ACCT2010 Sec 1,02/17/2026,19:30,45 min,S. Bauer,In Person
+880779,"Takahashi, Dev",dev.takahashi@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,04/06/2026,18:30,45 min,M. Osei,Online
+880781,"Ellison, Omar",omar.ellison2@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-01,03/05/2026,16:30,0:45,M. Osei,In Person
+880782,"Ellison, Omar",omar.ellison2@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,04/10/2026,17:30,1:00,S. Bauer,In Person
+880785,"Ellison, Omar",omar.ellison2@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210,04/21/2026,17:00,0:30,J. Park,F2F
+880787,"Ellison, Omar",omar.ellison2@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-01,02/09/2026,12:30,1:30,J. Park,Online
+880789,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Spring 2026 - Math & Science Lab,Stat 2010,01/27/2026,15:00,90 min,S. Bauer,Online
+880792,"Mbeki, Xavier",xavier.mbeki@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,02/13/2026,15:00,1:00,J. Park,Zoom
+880794,"Jensen, Jade",jade.jensen@students.example.edu,Spring 2026 - Learning Commons,ENGL 1010-01,04/17/2026,16:30,1:00,M. Osei,In Person
+880795,"Jensen, Jade",jade.jensen@students.example.edu,Spring 2026 - Learning Commons,ENGL1010,04/09/2026,15:00,45 min,A. Novak,In Person
+880798,"Jensen, Jade",jade.jensen@students.example.edu,Spring 2026 - Math & Science Lab,BIOL1610,03/04/2026,13:30,60 min,L. Haddad,Online
+880799,"Jensen, Jade",jade.jensen@students.example.edu,Spring 2026 - Math & Science Lab,BIOL1610,02/27/2026,11:00,60 min,T. Cole,F2F
+880802,"Jensen, Jade",jade.jensen@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,03/16/2026,18:00,60 min,A. Novak,In Person
+880804,"Jensen, Jade",jade.jensen@students.example.edu,Spring 2026 - Math & Science Lab,BIOL 1610-02,03/24/2026,9:30,60 min,S. Bauer,In Person
+880806,"Ellison, Elena",elena.ellison@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,04/03/2026,10:00,90 min,M. Osei,F2F
+880808,"Ellison, Elena",elena.ellison@students.example.edu,Spring 2026 - Learning Commons,ECON2020 Sec 1,04/29/2026,15:00,45 min,S. Bauer,In Person
+880810,"Ellison, Elena",elena.ellison@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,04/03/2026,10:00,45 min,J. Park,F2F
+880812,"Nakamura, Sofia",sofia.nakamura@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,04/20/2026,17:00,0:30,R. Tran,Online
+880814,"Nakamura, Sofia",sofia.nakamura@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,04/14/2026,16:00,60 min,L. Haddad,In Person
+880815,"Nakamura, Sofia",sofia.nakamura@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210 Sec 2,03/13/2026,10:30,60 min,R. Tran,F2F
+880817,"Nakamura, Sofia",sofia.nakamura@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-02,03/13/2026,12:30,0:45,R. Tran,Online
+880819,"Petrov, Jade",jade.petrov@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,04/27/2026,18:30,45 min,T. Cole,In Person
+880821,"Ellison, Zoe",zoe.ellison@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-02,04/20/2026,11:00,60 min,R. Tran,Online
+880822,"Ellison, Zoe",zoe.ellison@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110 Sec 2,04/23/2026,10:00,45 min,R. Tran,In Person
+880823,"Ellison, Zoe",zoe.ellison@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,03/20/2026,18:30,60 min,R. Tran,In Person
+880826,"Quintero, Hana",hana.quintero@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-02,05/01/2026,11:30,60 min,T. Cole,Online
+880828,"Quintero, Hana",hana.quintero@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510 Sec 2,02/02/2026,9:00,30 min,T. Cole,Zoom
+880831,"Quintero, Hana",hana.quintero@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510 Sec 2,05/01/2026,16:30,60 min,K. Mills,Online
+880832,"Quintero, Hana",hana.quintero@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,01/27/2026,12:30,90 min,L. Haddad,Online
+880834,"Vasquez, Priya",priya.vasquez@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110 Sec 2,04/17/2026,9:00,60 min,T. Cole,Online
+880835,"Vasquez, Priya",priya.vasquez@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110,03/20/2026,15:00,30 min,A. Novak,In Person
+880837,"Vasquez, Priya",priya.vasquez@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110,02/12/2026,14:00,60 min,R. Tran,Online
+880839,"Kim, Fatima",fatima.kim@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,02/13/2026,14:30,60 min,J. Park,In Person
+880840,"Kim, Fatima",fatima.kim@students.example.edu,Spring 2026 - Learning Commons,Ccis 2310,02/10/2026,12:30,90 min,R. Tran,In Person
+880841,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Spring 2026 - Learning Commons,ACCT2010 Sec 1,02/23/2026,15:00,60 min,R. Tran,In Person
+880842,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Spring 2026 - Learning Commons,ACCT2010 Sec 1,02/23/2026,12:30,45 min,A. Novak,Online
+880844,"Gutierrez, Paige",paige.gutierrez@students.example.edu,Spring 2026 - Learning Commons,ACCT 2010-01,03/25/2026,19:30,45 min,J. Park,In Person
+880846,"Nakamura, Wen",wen.nakamura@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-03,03/03/2026,17:00,45 min,A. Novak,Zoom
+880848,"Nakamura, Wen",wen.nakamura@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-03,01/26/2026,17:00,60 min,K. Mills,Online
+880850,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,BIOL1610 Sec 1,04/17/2026,12:00,1:00,R. Tran,In Person
+880852,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,03/23/2026,15:00,60 min,A. Novak,In Person
+880854,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,BIOL 1610-01,04/10/2026,15:30,1:00,J. Park,In Person
+880856,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,PHYS2010,03/12/2026,12:30,60 min,L. Haddad,Online
+880858,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,PHYS2010 Sec 1,04/24/2026,15:00,0:45,J. Park,In Person
+880860,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210,02/05/2026,18:30,1:00,A. Novak,In Person
+880862,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/06/2026,10:30,0:45,M. Osei,F2F
+880865,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/05/2026,15:00,0:45,R. Tran,Online
+880867,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Spring 2026 - Learning Commons,CCIS1510,02/20/2026,14:30,60 min,R. Tran,Online
+880868,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,03/20/2026,13:00,1:00,S. Bauer,In Person
+880871,"Yilmaz, Omar",omar.yilmaz@students.example.edu,Spring 2026 - Learning Commons,ECON2020 Sec 1,04/10/2026,10:30,30 min,R. Tran,In Person
+880874,"Garcia, Luis",luis.garcia@students.example.edu,Spring 2026 - Learning Commons,ECON2020 Sec 1,03/27/2026,19:00,60 min,K. Mills,Online
+880877,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510,04/23/2026,19:30,1:00,J. Park,In Person
+880878,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510 Sec 1,02/02/2026,16:00,60 min,L. Haddad,F2F
+880881,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,03/02/2026,10:30,30 min,L. Haddad,In Person
+880882,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,03/13/2026,19:30,60 min,J. Park,In Person
+880883,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,02/13/2026,16:30,60 min,T. Cole,In Person
+880884,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,03/17/2026,16:00,30 min,R. Tran,Online
+880885,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010 Sec 1,04/06/2026,11:00,60 min,A. Novak,In Person
+880886,"Quintero, Owen",owen.quintero2@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,02/11/2026,10:30,0:45,T. Cole,Online
+880888,"Brennan, Isla",isla.brennan@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,02/06/2026,10:00,1:00,M. Osei,F2F
+880890,"Brennan, Isla",isla.brennan@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-01,01/26/2026,18:00,0:30,J. Park,In Person
+880893,"Brennan, Isla",isla.brennan@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,03/20/2026,18:30,1:30,T. Cole,In Person
+880896,"Brennan, Isla",isla.brennan@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-01,01/30/2026,17:30,1:00,T. Cole,Online
+880897,"Petrov, Tara",tara.petrov@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-03,02/20/2026,14:30,1:00,S. Bauer,Online
+880898,"Petrov, Tara",tara.petrov@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-03,05/01/2026,18:00,45 min,L. Haddad,In Person
+880900,"Petrov, Tara",tara.petrov@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/27/2026,11:00,1:00,T. Cole,Online
+880901,"Petrov, Tara",tara.petrov@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210 Sec 1,03/17/2026,11:30,0:30,A. Novak,In Person
+880904,"Kim, Eli",eli.kim@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,02/23/2026,10:00,60 min,M. Osei,In Person
+880907,"Kim, Eli",eli.kim@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,05/01/2026,11:30,60 min,T. Cole,Online
+880910,"Kim, Theo",theo.kim@students.example.edu,Spring 2026 - Learning Commons,PSYC1010 Sec 2,02/20/2026,18:30,60 min,M. Osei,Online
+880911,"Kim, Theo",theo.kim@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-02,04/07/2026,19:00,60 min,M. Osei,Online
+880912,"Kim, Theo",theo.kim@students.example.edu,Spring 2026 - Learning Commons,Psyc 1010,03/18/2026,13:00,60 min,S. Bauer,In Person
+880915,"Gutierrez, Marco",marco.gutierrez@students.example.edu,Spring 2026 - Math & Science Lab,Math 1110,04/10/2026,10:30,60 min,T. Cole,Online
+880917,"Gutierrez, Marco",marco.gutierrez@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110,03/24/2026,14:30,1:00,K. Mills,In Person
+880920,"Gutierrez, Marco",marco.gutierrez@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1110-01,02/12/2026,17:30,1:00,L. Haddad,In Person
+880922,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,02/11/2026,12:00,60 min,T. Cole,F2F
+880924,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Math & Science Lab,Phys 2010,02/10/2026,15:00,60 min,R. Tran,In Person
+880926,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Math & Science Lab,Phys 2010,03/27/2026,11:30,60 min,S. Bauer,In Person
+880927,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,04/08/2026,19:00,1:00,M. Osei,In Person
+880928,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,01/27/2026,9:30,60 min,J. Park,In Person
+880930,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-02,02/19/2026,16:30,30 min,J. Park,In Person
+880931,"Lopez, Isla",isla.lopez@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-02,04/06/2026,10:30,30 min,K. Mills,In Person
+880932,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,04/09/2026,17:00,90 min,M. Osei,F2F
+880934,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,04/03/2026,10:30,0:30,J. Park,Online
+880937,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510 Sec 1,02/06/2026,18:30,1:00,J. Park,Online
+880940,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510,01/26/2026,15:30,60 min,L. Haddad,In Person
+880942,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,02/04/2026,16:00,60 min,L. Haddad,Zoom
+880945,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,STAT 2010-01,02/26/2026,14:30,1:00,T. Cole,In Person
+880947,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,02/23/2026,9:30,60 min,S. Bauer,In Person
+880948,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,PHYS2010,02/02/2026,9:30,60 min,S. Bauer,In Person
+880949,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,03/12/2026,9:00,0:45,R. Tran,Online
+880952,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,02/03/2026,14:30,45 min,A. Novak,In Person
+880954,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-01,03/24/2026,12:30,60 min,L. Haddad,Online
+880957,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-01,01/30/2026,13:00,60 min,J. Park,Online
+880959,"Lopez, Gabe",gabe.lopez@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,02/25/2026,16:30,1:00,R. Tran,In Person
+880961,"Petrov, Tara",tara.petrov2@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510,04/17/2026,11:00,0:45,L. Haddad,Zoom
+880963,"Patel, Bianca",bianca.patel@students.example.edu,Spring 2026 - Learning Commons,CCIS1510 Sec 1,03/13/2026,18:00,45 min,S. Bauer,Online
+880964,"Patel, Bianca",bianca.patel@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,03/27/2026,15:30,1:30,S. Bauer,Online
+880965,"Patel, Bianca",bianca.patel@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210,03/03/2026,10:30,30 min,S. Bauer,In Person
+880966,"Patel, Bianca",bianca.patel@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,01/30/2026,18:00,90 min,T. Cole,In Person
+880969,"Patel, Bianca",bianca.patel@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-02,03/06/2026,17:30,1:30,S. Bauer,F2F
+880970,"Patel, Bianca",bianca.patel@students.example.edu,Spring 2026 - Math & Science Lab,CHEM 1210-02,03/13/2026,15:00,60 min,S. Bauer,In Person
+880972,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,01/26/2026,17:00,90 min,R. Tran,In Person
+880973,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS2310,03/27/2026,9:00,1:00,A. Novak,Online
+880974,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,05/01/2026,17:30,30 min,A. Novak,In Person
+880976,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,04/24/2026,16:30,60 min,M. Osei,F2F
+880977,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,03/05/2026,15:30,60 min,R. Tran,F2F
+880979,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,02/10/2026,14:30,1:30,K. Mills,In Person
+880982,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS1510,03/26/2026,16:00,30 min,S. Bauer,In Person
+880984,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Learning Commons,CCIS 1510-02,03/20/2026,14:00,60 min,J. Park,F2F
+880986,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,02/24/2026,13:30,30 min,K. Mills,In Person
+880987,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,PHYS2010 Sec 1,02/13/2026,18:00,1:00,K. Mills,Online
+880990,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210 Sec 2,04/03/2026,13:00,60 min,J. Park,In Person
+880991,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,03/20/2026,9:30,30 min,R. Tran,Online
+880993,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,04/20/2026,10:00,90 min,M. Osei,In Person
+880996,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Math & Science Lab,Math 1510,02/03/2026,15:30,30 min,A. Novak,In Person
+880997,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,03/06/2026,9:00,30 min,K. Mills,Online
+881000,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Learning Commons,ENGL1010,03/03/2026,16:30,1:00,R. Tran,In Person
+881001,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Learning Commons,ACCT 2010-02,04/20/2026,13:30,1:00,K. Mills,In Person
+881004,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Learning Commons,ACCT2010,04/02/2026,19:30,60 min,S. Bauer,Online
+881005,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Spring 2026 - Learning Commons,Acct 2010,04/21/2026,19:30,1:30,A. Novak,In Person
+881008,"Petrov, Nia",nia.petrov@students.example.edu,Spring 2026 - Math & Science Lab,MATH1110,02/13/2026,15:00,45 min,A. Novak,In Person
+881011,"Petrov, Nia",nia.petrov@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010,04/14/2026,18:00,1:30,A. Novak,In Person
+881013,"Holloway, Gabe",gabe.holloway@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,02/11/2026,13:30,1:00,R. Tran,Online
+881015,"Holloway, Gabe",gabe.holloway@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,04/09/2026,15:00,45 min,J. Park,In Person
+881016,"Holloway, Gabe",gabe.holloway@students.example.edu,Spring 2026 - Math & Science Lab,BIOL1610 Sec 2,02/05/2026,12:30,60 min,R. Tran,Online
+881018,"Holloway, Gabe",gabe.holloway@students.example.edu,Spring 2026 - Math & Science Lab,Biol 1610,03/13/2026,11:00,60 min,S. Bauer,In Person
+881019,"Xu, Uma",uma.xu@students.example.edu,Spring 2026 - Learning Commons,ENGL1010 Sec 3,03/06/2026,19:00,60 min,J. Park,In Person
+881020,"Xu, Uma",uma.xu@students.example.edu,Spring 2026 - Learning Commons,ENGL 1010-03,03/24/2026,19:30,90 min,L. Haddad,In Person
+881023,"Xu, Uma",uma.xu@students.example.edu,Spring 2026 - Learning Commons,ENGL1010 Sec 3,03/31/2026,18:30,1:00,J. Park,Online
+881026,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Math & Science Lab,CHEM1210 Sec 1,04/27/2026,11:00,0:45,T. Cole,In Person
+881027,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/04/2026,15:00,60 min,K. Mills,Online
+881030,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Math & Science Lab,Chem 1210,02/13/2026,17:00,45 min,K. Mills,In Person
+881031,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,02/16/2026,17:30,60 min,T. Cole,In Person
+881034,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Learning Commons,CCIS 2310-01,04/15/2026,16:30,90 min,S. Bauer,F2F
+881037,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,03/06/2026,11:30,90 min,J. Park,In Person
+881039,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Spring 2026 - Learning Commons,CCIS2310 Sec 1,04/13/2026,18:00,1:00,K. Mills,In Person
+881040,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,02/04/2026,17:00,90 min,K. Mills,In Person
+881042,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,03/18/2026,18:00,30 min,J. Park,In Person
+881045,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Spring 2026 - Learning Commons,ECON 2020-01,02/13/2026,12:30,60 min,J. Park,In Person
+881047,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Spring 2026 - Learning Commons,Econ 2020,04/06/2026,16:30,1:00,J. Park,Online
+881049,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-01,04/08/2026,11:30,60 min,T. Cole,In Person
+881050,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Learning Commons,PSYC1010,03/30/2026,14:30,0:45,S. Bauer,In Person
+881052,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Learning Commons,PSYC1010 Sec 1,02/17/2026,13:30,90 min,A. Novak,In Person
+881053,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010 Sec 2,03/26/2026,9:30,1:00,T. Cole,Zoom
+881056,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Math & Science Lab,Stat 2010,04/29/2026,19:00,45 min,J. Park,In Person
+881058,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Math & Science Lab,Stat 2010,03/10/2026,18:30,45 min,K. Mills,In Person
+881059,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Math & Science Lab,STAT2010 Sec 2,01/27/2026,16:00,0:45,L. Haddad,Online
+881062,"Ortega, Sofia",sofia.ortega@students.example.edu,Spring 2026 - Math & Science Lab,Stat 2010,04/27/2026,17:00,60 min,S. Bauer,In Person
+881064,"Lindqvist, Marco",marco.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,MATH 1510-01,02/06/2026,13:30,60 min,L. Haddad,Online
+881067,"Lindqvist, Marco",marco.lindqvist@students.example.edu,Spring 2026 - Math & Science Lab,MATH1510,02/26/2026,16:00,45 min,R. Tran,In Person
+881068,"Kim, Bianca",bianca.kim@students.example.edu,Spring 2026 - Learning Commons,Ccis 1510,02/26/2026,9:30,0:45,M. Osei,In Person
+881070,"Kim, Bianca",bianca.kim@students.example.edu,Spring 2026 - Learning Commons,CCIS1510 Sec 1,04/15/2026,19:00,90 min,M. Osei,In Person
+881071,"Kim, Bianca",bianca.kim@students.example.edu,Spring 2026 - Learning Commons,CCIS1510 Sec 1,04/14/2026,12:30,45 min,K. Mills,F2F
+881074,"Alvarez, Hana",hana.alvarez@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-01,03/09/2026,18:00,45 min,T. Cole,Zoom
+881075,"Alvarez, Hana",hana.alvarez@students.example.edu,Spring 2026 - Learning Commons,PSYC 1010-01,03/04/2026,18:30,60 min,L. Haddad,Online
+881076,"Alvarez, Hana",hana.alvarez@students.example.edu,Spring 2026 - Learning Commons,Psyc 1010,02/24/2026,9:00,60 min,R. Tran,In Person
+881077,"Alvarez, Hana",hana.alvarez@students.example.edu,Spring 2026 - Math & Science Lab,PHYS 2010-01,01/30/2026,14:30,1:00,J. Park,Online
+881078,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ECON2020,10/02/2026,10:00,45 min,L. Haddad,In Person
+881081,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,09/25/2026,19:30,45 min,L. Haddad,Online
+881082,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,10/02/2026,15:30,1:30,R. Tran,In Person
+881085,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,09/11/2026,16:30,45 min,R. Tran,In Person
+881088,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,11/13/2026,15:00,30 min,J. Park,In Person
+881091,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,10/23/2026,11:00,60 min,J. Park,In Person
+881093,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/22/2026,14:00,30 min,K. Mills,Online
+881094,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,10/06/2026,15:30,1:00,J. Park,In Person
+881096,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,11/06/2026,18:30,60 min,M. Osei,In Person
+881098,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-01,11/13/2026,14:00,60 min,L. Haddad,Online
+881100,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-01,11/17/2026,10:00,1:00,J. Park,Online
+881103,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,10/05/2026,18:30,1:00,J. Park,In Person
+881104,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,11/04/2026,14:00,60 min,S. Bauer,In Person
+881107,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-01,09/11/2026,9:30,60 min,J. Park,Online
+881109,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ENGL1010 Sec 1,09/25/2026,17:30,30 min,J. Park,In Person
+881112,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ENGL1010 Sec 1,09/18/2026,10:00,45 min,T. Cole,In Person
+881114,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,ENGL1010,09/24/2026,16:00,60 min,S. Bauer,In Person
+881117,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,PSYC1010,10/23/2026,15:00,0:45,K. Mills,Online
+881119,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,10/09/2026,18:00,30 min,M. Osei,In Person
+881121,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,11/13/2026,13:00,1:00,K. Mills,In Person
+881122,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,10/29/2026,17:30,90 min,T. Cole,In Person
+881123,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,11/06/2026,16:00,60 min,M. Osei,In Person
+881124,"Patel, Noah",noah.patel@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,09/24/2026,10:30,90 min,S. Bauer,In Person
+881127,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2026 - Learning Commons,Acct 2010,11/18/2026,16:30,60 min,L. Haddad,In Person
+881128,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-01,10/02/2026,10:30,1:30,L. Haddad,In Person
+881129,"Garcia, Maya",maya.garcia@students.example.edu,Fall 2026 - Learning Commons,ACCT2010,10/27/2026,12:30,60 min,R. Tran,In Person
+881131,"Huang, Rosa",rosa.huang@students.example.edu,Fall 2026 - Math & Science Lab,MATH1110 Sec 3,09/25/2026,16:30,30 min,T. Cole,In Person
+881132,"Huang, Rosa",rosa.huang@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,09/14/2026,12:00,90 min,A. Novak,In Person
+881134,"Ibrahim, Val",val.ibrahim@students.example.edu,Fall 2026 - Learning Commons,PSYC1010 Sec 2,10/29/2026,9:30,1:00,M. Osei,F2F
+881136,"Ibrahim, Val",val.ibrahim@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,10/09/2026,19:00,90 min,M. Osei,In Person
+881139,"Ibrahim, Val",val.ibrahim@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,09/16/2026,12:00,60 min,J. Park,Online
+881142,"Ibrahim, Val",val.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,10/09/2026,16:00,45 min,R. Tran,In Person
+881143,"Ibrahim, Val",val.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,09/25/2026,16:00,60 min,J. Park,F2F
+881146,"Kowalski, Gabe",gabe.kowalski@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,10/23/2026,9:30,60 min,L. Haddad,In Person
+881148,"Patel, Reza",reza.patel@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,11/06/2026,12:00,0:45,A. Novak,In Person
+881149,"Patel, Reza",reza.patel@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/23/2026,15:00,45 min,K. Mills,In Person
+881152,"Patel, Reza",reza.patel@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-02,10/26/2026,19:30,1:00,A. Novak,In Person
+881154,"Patel, Reza",reza.patel@students.example.edu,Fall 2026 - Learning Commons,CCIS1510,09/18/2026,18:00,45 min,M. Osei,Online
+881157,"Patel, Reza",reza.patel@students.example.edu,Fall 2026 - Learning Commons,Ccis 1510,09/28/2026,13:00,60 min,M. Osei,Online
+881158,"Reyes, Val",val.reyes@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,10/09/2026,11:00,30 min,L. Haddad,In Person
+881161,"Reyes, Val",val.reyes@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,09/22/2026,10:00,90 min,T. Cole,Online
+881164,"Reyes, Val",val.reyes@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,11/13/2026,17:30,1:00,R. Tran,Online
+881166,"Gutierrez, Grace",grace.gutierrez@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,10/30/2026,17:30,60 min,J. Park,In Person
+881168,"Sato, Reza",reza.sato@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210 Sec 1,09/22/2026,14:30,90 min,A. Novak,Online
+881171,"Sato, Reza",reza.sato@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/21/2026,10:30,30 min,M. Osei,In Person
+881173,"Sato, Reza",reza.sato@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,10/08/2026,15:00,1:00,S. Bauer,Online
+881175,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,10/26/2026,10:00,90 min,K. Mills,F2F
+881177,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,09/29/2026,13:30,60 min,R. Tran,In Person
+881179,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/06/2026,17:30,60 min,K. Mills,In Person
+881180,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/03/2026,14:30,60 min,J. Park,F2F
+881182,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/30/2026,10:00,30 min,M. Osei,In Person
+881185,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,11/13/2026,13:00,60 min,M. Osei,In Person
+881186,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,09/17/2026,12:00,60 min,S. Bauer,Online
+881187,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,10/23/2026,16:30,0:45,S. Bauer,F2F
+881188,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,11/19/2026,12:00,45 min,S. Bauer,In Person
+881191,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,10/30/2026,10:30,60 min,J. Park,Online
+881194,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Learning Commons,Ccis 1510,09/11/2026,16:30,90 min,J. Park,In Person
+881195,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Learning Commons,CCIS1510,10/20/2026,12:30,60 min,T. Cole,In Person
+881198,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Learning Commons,CCIS1510 Sec 1,09/07/2026,15:30,60 min,L. Haddad,Online
+881199,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Learning Commons,CCIS1510 Sec 1,10/30/2026,13:00,60 min,J. Park,In Person
+881202,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Learning Commons,Ccis 1510,11/18/2026,18:00,45 min,M. Osei,Online
+881205,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,10/15/2026,13:00,60 min,S. Bauer,Online
+881206,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/26/2026,16:30,60 min,K. Mills,Zoom
+881209,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,11/13/2026,19:00,1:00,J. Park,F2F
+881211,"Mbeki, Tara",tara.mbeki@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210 Sec 1,11/03/2026,17:30,1:30,M. Osei,Online
+881214,"Ekwueme, Omar",omar.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-02,09/08/2026,19:30,30 min,J. Park,In Person
+881217,"Ekwueme, Omar",omar.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-02,10/21/2026,10:30,90 min,T. Cole,Online
+881220,"Ibrahim, Alex",alex.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210 Sec 1,09/21/2026,18:30,60 min,A. Novak,In Person
+881221,"Banerjee, Will",will.banerjee@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/21/2026,10:00,90 min,R. Tran,Online
+881223,"Delgado, Caleb",caleb.delgado@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/12/2026,16:30,60 min,T. Cole,In Person
+881224,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,10/23/2026,18:00,1:00,J. Park,Online
+881226,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,11/18/2026,13:30,1:00,J. Park,Online
+881229,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Learning Commons,ECON2020 Sec 1,09/09/2026,15:00,1:00,R. Tran,In Person
+881231,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,10/02/2026,16:30,30 min,M. Osei,In Person
+881232,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,09/09/2026,18:30,30 min,R. Tran,In Person
+881235,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,09/11/2026,11:30,1:00,L. Haddad,In Person
+881237,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,11/20/2026,10:00,30 min,A. Novak,Zoom
+881239,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,11/13/2026,13:00,90 min,T. Cole,In Person
+881241,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,10/12/2026,11:30,1:00,M. Osei,Online
+881242,"Petrov, Ben",ben.petrov@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,09/30/2026,16:00,60 min,S. Bauer,F2F
+881244,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,10/02/2026,17:00,60 min,K. Mills,F2F
+881246,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010,11/03/2026,19:00,60 min,S. Bauer,In Person
+881248,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2026 - Learning Commons,Acct 2010,10/26/2026,19:30,1:30,J. Park,Online
+881250,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-01,10/23/2026,10:30,60 min,T. Cole,Online
+881251,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,10/05/2026,18:00,90 min,T. Cole,In Person
+881254,"Ibrahim, Owen",owen.ibrahim@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,11/06/2026,17:30,60 min,S. Bauer,In Person
+881255,"Dawson, Maya",maya.dawson@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,10/30/2026,17:30,30 min,J. Park,In Person
+881256,"Huang, Yara",yara.huang@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,09/09/2026,15:00,30 min,A. Novak,Zoom
+881257,"Alvarez, Eli",eli.alvarez@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,09/09/2026,12:30,45 min,K. Mills,Online
+881259,"Garcia, Rosa",rosa.garcia@students.example.edu,Fall 2026 - Learning Commons,Acct 2010,11/12/2026,10:00,30 min,T. Cole,Online
+881261,"Takahashi, Fatima",fatima.takahashi@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,10/23/2026,9:00,60 min,J. Park,In Person
+881264,"Underwood, Grace",grace.underwood@students.example.edu,Fall 2026 - Learning Commons,ACCT2010 Sec 1,09/07/2026,10:00,60 min,M. Osei,In Person
+881265,"Underwood, Grace",grace.underwood@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,11/10/2026,17:00,30 min,J. Park,In Person
+881268,"Dawson, Jade",jade.dawson@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-01,09/08/2026,15:00,1:00,K. Mills,In Person
+881270,"Garcia, Victor",victor.garcia@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/06/2026,13:30,0:30,K. Mills,In Person
+881271,"Rossi, Omar",omar.rossi@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-01,11/18/2026,18:30,90 min,J. Park,In Person
+881274,"Rossi, Omar",omar.rossi@students.example.edu,Fall 2026 - Learning Commons,Ccis 1510,10/09/2026,12:00,60 min,R. Tran,Online
+881277,"Castillo, Alex",alex.castillo@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/24/2026,12:30,90 min,K. Mills,Online
+881280,"Castillo, Alex",alex.castillo@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,11/20/2026,14:00,1:00,L. Haddad,In Person
+881283,"Castillo, Alex",alex.castillo@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,10/23/2026,15:00,45 min,T. Cole,In Person
+881285,"Castillo, Alex",alex.castillo@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/25/2026,9:00,30 min,L. Haddad,F2F
+881288,"Castillo, Alex",alex.castillo@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,10/09/2026,10:30,90 min,K. Mills,Online
+881291,"Banerjee, Yara",yara.banerjee@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,09/07/2026,15:30,60 min,T. Cole,In Person
+881293,"Yilmaz, Isla",isla.yilmaz@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-02,09/25/2026,11:00,30 min,K. Mills,Online
+881296,"Silva, Ben",ben.silva@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,10/23/2026,17:00,1:00,S. Bauer,In Person
+881299,"Silva, Ben",ben.silva@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,10/02/2026,14:30,60 min,M. Osei,In Person
+881302,"Silva, Ben",ben.silva@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,10/30/2026,14:30,90 min,J. Park,In Person
+881305,"Silva, Ben",ben.silva@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,10/16/2026,15:00,60 min,L. Haddad,Online
+881308,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,10/23/2026,15:30,1:00,S. Bauer,In Person
+881310,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,11/09/2026,9:30,60 min,S. Bauer,F2F
+881311,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Learning Commons,CCIS2310,10/20/2026,12:00,90 min,J. Park,Zoom
+881313,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,11/06/2026,16:30,1:00,J. Park,F2F
+881314,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,10/15/2026,12:00,1:30,M. Osei,Online
+881317,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,10/30/2026,15:00,0:30,M. Osei,Zoom
+881318,"Ortega, Kofi",kofi.ortega@students.example.edu,Fall 2026 - Learning Commons,CCIS2310,09/18/2026,10:30,60 min,S. Bauer,In Person
+881319,"Zimmerman, Priya",priya.zimmerman@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/17/2026,14:30,60 min,J. Park,F2F
+881320,"Sato, Dev",dev.sato@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,09/28/2026,18:30,45 min,A. Novak,Zoom
+881322,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010 Sec 2,10/09/2026,9:00,45 min,K. Mills,F2F
+881323,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,09/11/2026,13:00,90 min,L. Haddad,In Person
+881325,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/29/2026,11:30,60 min,M. Osei,In Person
+881326,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/15/2026,16:00,90 min,R. Tran,In Person
+881329,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,11/13/2026,15:00,60 min,S. Bauer,Online
+881332,"Ekwueme, Uma",uma.ekwueme2@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/11/2026,19:30,45 min,T. Cole,In Person
+881333,"Jovanovic, Ben",ben.jovanovic@students.example.edu,Fall 2026 - Learning Commons,ACCT2010 Sec 1,10/05/2026,19:30,90 min,M. Osei,Online
+881334,"Jovanovic, Ben",ben.jovanovic@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-01,10/05/2026,16:00,60 min,K. Mills,Online
+881335,"Jovanovic, Ben",ben.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210,11/06/2026,9:00,1:00,L. Haddad,F2F
+881336,"Jovanovic, Ben",ben.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/12/2026,12:00,60 min,A. Novak,In Person
+881338,"Whitfield, Carla",carla.whitfield@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,10/02/2026,12:30,30 min,R. Tran,In Person
+881339,"Whitfield, Carla",carla.whitfield@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,10/30/2026,18:00,60 min,S. Bauer,F2F
+881340,"Whitfield, Carla",carla.whitfield@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,09/25/2026,13:00,1:00,T. Cole,In Person
+881341,"Patel, Elena",elena.patel@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/30/2026,12:30,30 min,R. Tran,In Person
+881342,"Patel, Elena",elena.patel@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,09/09/2026,15:30,0:45,R. Tran,F2F
+881343,"Patel, Elena",elena.patel@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,10/01/2026,19:30,45 min,R. Tran,F2F
+881346,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,10/05/2026,10:30,30 min,R. Tran,In Person
+881347,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-01,10/30/2026,9:30,90 min,J. Park,In Person
+881350,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,11/11/2026,16:00,60 min,L. Haddad,F2F
+881351,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-01,09/18/2026,18:30,60 min,J. Park,In Person
+881353,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/29/2026,15:30,30 min,T. Cole,In Person
+881355,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,09/18/2026,10:00,1:00,J. Park,In Person
+881356,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/18/2026,15:00,60 min,T. Cole,Online
+881359,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,11/12/2026,13:30,60 min,S. Bauer,In Person
+881362,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/11/2026,15:00,60 min,L. Haddad,In Person
+881363,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Learning Commons,Acct 2010,09/25/2026,10:00,1:00,L. Haddad,In Person
+881366,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-02,10/23/2026,10:30,90 min,R. Tran,In Person
+881367,"Jovanovic, Owen",owen.jovanovic@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-02,10/06/2026,12:30,1:30,M. Osei,In Person
+881368,"Dawson, Ivan",ivan.dawson@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210 Sec 2,09/22/2026,14:00,90 min,K. Mills,In Person
+881369,"Dawson, Ivan",ivan.dawson@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-02,10/27/2026,19:00,60 min,M. Osei,Online
+881371,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,10/06/2026,18:30,60 min,L. Haddad,Online
+881374,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2026 - Learning Commons,CCIS2310 Sec 1,10/16/2026,10:30,30 min,R. Tran,In Person
+881376,"Iverson, Jade",jade.iverson@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,11/13/2026,14:00,30 min,R. Tran,Online
+881377,"Vasquez, Xavier",xavier.vasquez@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,09/23/2026,17:00,45 min,K. Mills,In Person
+881379,"Fontaine, Val",val.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,11/09/2026,16:00,1:00,S. Bauer,Online
+881381,"Fontaine, Val",val.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/19/2026,11:00,60 min,A. Novak,Online
+881384,"Fontaine, Val",val.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,09/10/2026,11:30,90 min,M. Osei,Online
+881387,"Lopez, Paige",paige.lopez@students.example.edu,Fall 2026 - Math & Science Lab,MATH1110 Sec 3,10/23/2026,9:30,30 min,A. Novak,In Person
+881388,"Lopez, Paige",paige.lopez@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,11/16/2026,16:00,30 min,K. Mills,In Person
+881391,"Lopez, Paige",paige.lopez@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-03,11/06/2026,9:00,60 min,A. Novak,In Person
+881392,"Kim, Uma",uma.kim@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,10/26/2026,9:30,30 min,S. Bauer,In Person
+881393,"Kim, Uma",uma.kim@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-02,11/16/2026,13:30,1:00,L. Haddad,Online
+881395,"Kim, Uma",uma.kim@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-02,09/18/2026,17:30,60 min,A. Novak,Zoom
+881398,"Garcia, Marco",marco.garcia@students.example.edu,Fall 2026 - Learning Commons,CCIS2310 Sec 1,11/11/2026,15:00,1:00,S. Bauer,F2F
+881400,"Takahashi, Dev",dev.takahashi@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,10/12/2026,16:00,90 min,M. Osei,Online
+881402,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,10/12/2026,13:00,60 min,S. Bauer,Online
+881404,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/18/2026,14:00,60 min,J. Park,F2F
+881405,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/17/2026,12:30,45 min,K. Mills,Online
+881408,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/27/2026,11:30,60 min,M. Osei,In Person
+881411,"Fischer, Rosa",rosa.fischer@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,09/15/2026,11:30,0:30,R. Tran,Zoom
+881414,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,11/10/2026,14:00,60 min,J. Park,Online
+881416,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2026 - Learning Commons,ENGL1010,11/03/2026,14:30,45 min,M. Osei,In Person
+881419,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2026 - Learning Commons,CCIS2310 Sec 1,10/01/2026,10:00,90 min,A. Novak,In Person
+881421,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,11/13/2026,13:00,60 min,J. Park,In Person
+881423,"Ellison, Omar",omar.ellison2@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,10/26/2026,9:30,60 min,A. Novak,In Person
+881424,"Moreau, Maya",maya.moreau@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,10/22/2026,19:30,30 min,J. Park,Online
+881427,"Moreau, Maya",maya.moreau@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,10/15/2026,16:30,45 min,R. Tran,In Person
+881429,"Xu, Hiro",hiro.xu@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,11/06/2026,15:30,60 min,A. Novak,In Person
+881431,"Xu, Hiro",hiro.xu@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,11/02/2026,13:30,1:30,R. Tran,Online
+881432,"Xu, Hiro",hiro.xu@students.example.edu,Fall 2026 - Learning Commons,CCIS2310 Sec 1,09/17/2026,19:30,1:00,K. Mills,In Person
+881434,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,11/12/2026,11:30,60 min,K. Mills,In Person
+881437,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,11/20/2026,14:00,60 min,L. Haddad,In Person
+881439,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,11/03/2026,18:00,60 min,A. Novak,In Person
+881442,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Learning Commons,CCIS2310 Sec 1,09/24/2026,15:00,60 min,S. Bauer,In Person
+881444,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,09/10/2026,19:30,90 min,T. Cole,In Person
+881446,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,11/16/2026,17:00,60 min,L. Haddad,Zoom
+881449,"Moreau, Tara",tara.moreau@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,10/21/2026,12:30,60 min,R. Tran,In Person
+881451,"Petrov, Jade",jade.petrov@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/18/2026,9:30,0:45,M. Osei,Online
+881454,"Garcia, Hana",hana.garcia@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,11/02/2026,11:00,60 min,L. Haddad,In Person
+881456,"Jovanovic, Grace",grace.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010,10/07/2026,12:30,90 min,L. Haddad,In Person
+881457,"Jovanovic, Grace",grace.jovanovic@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010 Sec 2,09/10/2026,15:00,30 min,R. Tran,In Person
+881459,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/14/2026,15:00,60 min,L. Haddad,Online
+881462,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/15/2026,14:30,90 min,S. Bauer,Online
+881465,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,10/21/2026,13:00,45 min,L. Haddad,In Person
+881467,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,10/19/2026,19:00,1:00,T. Cole,Online
+881470,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/23/2026,9:00,30 min,A. Novak,In Person
+881471,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010 Sec 2,09/17/2026,19:00,1:00,R. Tran,In Person
+881472,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,11/13/2026,15:00,60 min,R. Tran,Online
+881475,"Silva, Theo",theo.silva@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,11/13/2026,16:30,60 min,T. Cole,Online
+881476,"Ellison, Zoe",zoe.ellison@students.example.edu,Fall 2026 - Learning Commons,ACCT2010,09/11/2026,10:00,1:00,K. Mills,In Person
+881477,"Moreau, Ivan",ivan.moreau@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,11/06/2026,13:30,90 min,S. Bauer,F2F
+881479,"Quintero, Hana",hana.quintero@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,09/14/2026,13:30,60 min,M. Osei,Online
+881481,"Quintero, Hana",hana.quintero@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/21/2026,11:30,1:30,L. Haddad,Zoom
+881484,"Quintero, Hana",hana.quintero@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,11/06/2026,13:30,60 min,A. Novak,Online
+881487,"Quintero, Hana",hana.quintero@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,09/21/2026,18:30,60 min,J. Park,In Person
+881489,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/02/2026,17:30,30 min,A. Novak,Zoom
+881491,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,09/11/2026,13:00,1:00,J. Park,F2F
+881492,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,10/30/2026,11:30,60 min,M. Osei,In Person
+881493,"Vasquez, Priya",priya.vasquez@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-02,11/17/2026,19:30,0:45,T. Cole,Online
+881494,"Vasquez, Zane",zane.vasquez@students.example.edu,Fall 2026 - Learning Commons,ECON2020,10/02/2026,15:00,60 min,A. Novak,In Person
+881496,"Kim, Fatima",fatima.kim@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210 Sec 1,10/27/2026,9:30,0:45,R. Tran,F2F
+881498,"Kim, Fatima",fatima.kim@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,10/26/2026,12:00,45 min,K. Mills,In Person
+881500,"Kim, Fatima",fatima.kim@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-01,10/09/2026,12:30,1:30,T. Cole,In Person
+881501,"Kim, Fatima",fatima.kim@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,10/16/2026,15:30,45 min,R. Tran,In Person
+881503,"Kim, Fatima",fatima.kim@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,10/06/2026,12:30,60 min,M. Osei,In Person
+881505,"Huang, Elena",elena.huang@students.example.edu,Fall 2026 - Learning Commons,CCIS1510,09/25/2026,15:00,1:00,R. Tran,In Person
+881506,"Huang, Elena",elena.huang@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-02,11/02/2026,15:00,60 min,S. Bauer,In Person
+881509,"Vasquez, Isla",isla.vasquez@students.example.edu,Fall 2026 - Learning Commons,ECON2020 Sec 1,10/16/2026,12:30,1:00,K. Mills,In Person
+881510,"Vasquez, Isla",isla.vasquez@students.example.edu,Fall 2026 - Learning Commons,ECON2020 Sec 1,10/21/2026,11:30,60 min,A. Novak,In Person
+881513,"Nakamura, Wen",wen.nakamura@students.example.edu,Fall 2026 - Learning Commons,CCIS1510,10/09/2026,18:00,90 min,A. Novak,Zoom
+881514,"Nakamura, Wen",wen.nakamura@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-02,09/16/2026,10:30,60 min,L. Haddad,F2F
+881516,"Jensen, Zoe",zoe.jensen@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,10/19/2026,14:00,90 min,J. Park,In Person
+881518,"Jensen, Zoe",zoe.jensen@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,11/18/2026,19:30,45 min,J. Park,Online
+881519,"Jensen, Zoe",zoe.jensen@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,10/09/2026,18:00,1:00,A. Novak,In Person
+881522,"Jensen, Zoe",zoe.jensen@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-02,11/12/2026,14:30,90 min,J. Park,In Person
+881524,"Jensen, Zoe",zoe.jensen@students.example.edu,Fall 2026 - Learning Commons,CCIS1510,10/22/2026,19:00,45 min,M. Osei,In Person
+881526,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Learning Commons,CCIS1510 Sec 1,10/23/2026,17:30,45 min,T. Cole,F2F
+881527,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Learning Commons,Ccis 1510,09/22/2026,18:00,60 min,M. Osei,In Person
+881528,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Learning Commons,CCIS 1510-01,09/11/2026,12:30,0:45,K. Mills,Online
+881530,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,11/06/2026,9:00,60 min,R. Tran,Online
+881532,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-02,10/02/2026,14:00,60 min,S. Bauer,In Person
+881535,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,10/21/2026,13:00,60 min,A. Novak,Online
+881536,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,09/24/2026,15:30,45 min,L. Haddad,In Person
+881538,"Underwood, Lena",lena.underwood@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,09/29/2026,15:00,30 min,A. Novak,In Person
+881539,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,11/13/2026,15:00,0:30,M. Osei,Online
+881542,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,09/07/2026,19:30,1:00,A. Novak,In Person
+881544,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,10/16/2026,13:00,60 min,A. Novak,In Person
+881546,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/28/2026,10:30,60 min,M. Osei,In Person
+881548,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Learning Commons,CCIS2310,10/22/2026,19:00,60 min,T. Cole,In Person
+881549,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,10/08/2026,14:30,60 min,S. Bauer,In Person
+881551,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,09/10/2026,14:30,60 min,J. Park,In Person
+881554,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,10/09/2026,16:30,60 min,R. Tran,Zoom
+881556,"Lindqvist, Carla",carla.lindqvist@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,09/29/2026,15:00,1:00,S. Bauer,In Person
+881559,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,09/18/2026,11:30,60 min,T. Cole,In Person
+881560,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-03,10/23/2026,18:00,60 min,J. Park,In Person
+881562,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,10/19/2026,9:00,60 min,R. Tran,In Person
+881564,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Math & Science Lab,MATH1110 Sec 3,10/16/2026,10:30,1:30,M. Osei,In Person
+881566,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Math & Science Lab,MATH1110 Sec 3,11/09/2026,11:00,45 min,A. Novak,Online
+881568,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-03,11/12/2026,13:30,0:30,L. Haddad,In Person
+881570,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,09/18/2026,13:30,1:00,K. Mills,In Person
+881571,"Huang, Ben",ben.huang@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,09/11/2026,9:30,60 min,T. Cole,Zoom
+881572,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-03,11/05/2026,12:00,60 min,M. Osei,In Person
+881574,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,10/16/2026,9:00,60 min,A. Novak,In Person
+881577,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,MATH1110 Sec 3,09/18/2026,13:30,60 min,R. Tran,In Person
+881579,"Fontaine, Jamal",jamal.fontaine@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-03,10/22/2026,10:30,1:00,M. Osei,In Person
+881582,"Jovanovic, Owen",owen.jovanovic2@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/28/2026,12:30,1:00,S. Bauer,Online
+881583,"Yilmaz, Omar",omar.yilmaz@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,09/16/2026,17:30,60 min,A. Novak,F2F
+881585,"Garcia, Luis",luis.garcia@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 2,09/11/2026,11:00,1:00,R. Tran,In Person
+881588,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,11/03/2026,10:30,60 min,J. Park,In Person
+881589,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,11/10/2026,12:00,60 min,T. Cole,In Person
+881592,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,10/20/2026,16:30,1:00,M. Osei,Online
+881595,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,10/23/2026,17:00,60 min,K. Mills,Online
+881597,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Learning Commons,PSYC1010,09/14/2026,16:00,0:45,J. Park,Online
+881599,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,10/09/2026,9:30,60 min,A. Novak,In Person
+881602,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-02,09/18/2026,15:30,30 min,A. Novak,Online
+881603,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,09/29/2026,10:00,30 min,T. Cole,Online
+881604,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510,10/23/2026,17:00,30 min,M. Osei,Online
+881607,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/28/2026,16:00,1:00,J. Park,In Person
+881610,"Quintero, Owen",owen.quintero2@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,11/04/2026,9:00,45 min,M. Osei,In Person
+881612,"Ekwueme, Elena",elena.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/21/2026,11:30,1:00,J. Park,In Person
+881615,"Ekwueme, Elena",elena.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-02,11/17/2026,19:30,90 min,L. Haddad,In Person
+881616,"Whitfield, Dev",dev.whitfield@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,09/30/2026,13:00,60 min,L. Haddad,In Person
+881618,"Whitfield, Dev",dev.whitfield@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,11/06/2026,9:30,60 min,M. Osei,In Person
+881620,"Whitfield, Dev",dev.whitfield@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210 Sec 2,10/06/2026,12:00,60 min,J. Park,In Person
+881621,"Kim, Eli",eli.kim@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,09/25/2026,12:00,1:30,J. Park,In Person
+881624,"Kim, Theo",theo.kim@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/18/2026,19:30,1:00,J. Park,Online
+881625,"Kim, Theo",theo.kim@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,11/09/2026,17:00,1:00,J. Park,F2F
+881626,"Kim, Theo",theo.kim@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,11/19/2026,15:30,60 min,K. Mills,In Person
+881628,"Kim, Theo",theo.kim@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,10/16/2026,19:30,90 min,R. Tran,In Person
+881631,"Kim, Theo",theo.kim@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,09/10/2026,14:30,45 min,J. Park,Zoom
+881633,"Gutierrez, Marco",marco.gutierrez@students.example.edu,Fall 2026 - Math & Science Lab,CHEM1210,09/21/2026,19:00,45 min,M. Osei,In Person
+881636,"Gutierrez, Marco",marco.gutierrez@students.example.edu,Fall 2026 - Math & Science Lab,Chem 1210,10/01/2026,16:30,90 min,J. Park,In Person
+881638,"Vasquez, Zane",zane.vasquez2@students.example.edu,Fall 2026 - Math & Science Lab,CHEM 1210-01,10/16/2026,15:00,30 min,K. Mills,In Person
+881639,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Learning Commons,ENGL1010,11/09/2026,10:00,1:30,M. Osei,In Person
+881641,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-03,11/10/2026,17:30,1:00,R. Tran,In Person
+881642,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,10/08/2026,14:00,60 min,J. Park,In Person
+881644,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Learning Commons,ENGL1010,09/25/2026,14:00,60 min,L. Haddad,In Person
+881647,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610,09/11/2026,16:00,0:30,A. Novak,Online
+881649,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,09/28/2026,12:00,45 min,R. Tran,In Person
+881650,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,10/09/2026,14:00,60 min,K. Mills,In Person
+881651,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,11/20/2026,16:00,90 min,L. Haddad,Online
+881653,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,11/06/2026,10:30,0:30,J. Park,In Person
+881654,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,09/28/2026,11:00,60 min,K. Mills,Online
+881657,"Chowdhury, Tara",tara.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,11/13/2026,13:30,60 min,A. Novak,In Person
+881658,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,10/05/2026,12:00,1:00,S. Bauer,Online
+881659,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/09/2026,13:00,60 min,L. Haddad,In Person
+881661,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/21/2026,10:30,1:00,L. Haddad,In Person
+881664,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,MATH1510 Sec 2,09/14/2026,13:00,60 min,M. Osei,In Person
+881666,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,10/07/2026,15:30,1:00,L. Haddad,In Person
+881668,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,10/06/2026,9:30,1:00,A. Novak,Online
+881671,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,09/24/2026,12:30,30 min,M. Osei,In Person
+881672,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,10/16/2026,17:30,60 min,K. Mills,Online
+881673,"Garcia, Quinn",quinn.garcia@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,09/08/2026,17:30,0:45,A. Novak,In Person
+881675,"Sato, Bianca",bianca.sato@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,11/13/2026,18:00,60 min,J. Park,Zoom
+881678,"Sato, Bianca",bianca.sato@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,11/11/2026,11:30,1:00,K. Mills,Online
+881681,"Sato, Bianca",bianca.sato@students.example.edu,Fall 2026 - Learning Commons,CCIS2310,09/18/2026,19:00,0:45,A. Novak,Online
+881682,"Kim, Grace",grace.kim@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,11/06/2026,12:30,0:30,K. Mills,In Person
+881685,"Kim, Grace",grace.kim@students.example.edu,Fall 2026 - Math & Science Lab,BIOL1610 Sec 1,10/30/2026,12:30,45 min,R. Tran,In Person
+881687,"Kim, Grace",grace.kim@students.example.edu,Fall 2026 - Math & Science Lab,Biol 1610,09/29/2026,13:00,60 min,J. Park,In Person
+881688,"Kim, Grace",grace.kim@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,10/30/2026,11:00,30 min,T. Cole,Online
+881690,"Kim, Grace",grace.kim@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,09/11/2026,14:00,60 min,R. Tran,In Person
+881693,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,10/16/2026,10:30,30 min,K. Mills,In Person
+881696,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-02,10/26/2026,10:00,60 min,R. Tran,Online
+881699,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,09/25/2026,15:30,60 min,M. Osei,In Person
+881702,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,10/23/2026,18:30,1:00,S. Bauer,In Person
+881703,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,11/05/2026,9:30,60 min,L. Haddad,F2F
+881704,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,09/10/2026,11:30,0:30,L. Haddad,In Person
+881705,"Lopez, Gabe",gabe.lopez@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010,09/25/2026,11:30,60 min,R. Tran,In Person
+881708,"Takahashi, Eli",eli.takahashi@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/08/2026,18:30,30 min,M. Osei,In Person
+881709,"Delgado, Zane",zane.delgado@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,10/21/2026,10:30,60 min,M. Osei,In Person
+881711,"Patel, Eli",eli.patel@students.example.edu,Fall 2026 - Learning Commons,CCIS2310 Sec 1,10/08/2026,9:30,90 min,M. Osei,In Person
+881712,"Patel, Eli",eli.patel@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,10/01/2026,10:30,60 min,J. Park,F2F
+881713,"Patel, Eli",eli.patel@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,10/12/2026,13:30,90 min,A. Novak,Online
+881714,"Patel, Eli",eli.patel@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,09/29/2026,19:00,60 min,T. Cole,In Person
+881715,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/16/2026,9:00,1:30,J. Park,F2F
+881717,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,11/16/2026,19:00,90 min,M. Osei,In Person
+881720,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,09/23/2026,15:00,60 min,K. Mills,Online
+881722,"Patel, Bianca",bianca.patel@students.example.edu,Fall 2026 - Learning Commons,Acct 2010,10/28/2026,11:30,60 min,L. Haddad,Zoom
+881725,"Vasquez, Theo",theo.vasquez@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,10/30/2026,19:00,1:00,S. Bauer,F2F
+881727,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,11/03/2026,16:30,0:30,R. Tran,In Person
+881729,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,10/26/2026,10:00,1:00,M. Osei,Online
+881731,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010,11/02/2026,19:30,45 min,K. Mills,In Person
+881732,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,STAT 2010-02,11/06/2026,10:00,1:00,R. Tran,Online
+881734,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/13/2026,9:00,1:00,T. Cole,Online
+881735,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-02,11/13/2026,15:00,60 min,S. Bauer,Online
+881738,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,11/09/2026,13:00,1:00,J. Park,In Person
+881740,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-01,10/20/2026,16:30,60 min,M. Osei,Online
+881743,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Learning Commons,PSYC1010,09/28/2026,12:00,60 min,K. Mills,In Person
+881746,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Learning Commons,Psyc 1010,09/18/2026,9:00,45 min,K. Mills,Online
+881748,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-01,09/23/2026,19:30,90 min,S. Bauer,In Person
+881751,"Lindqvist, Jade",jade.lindqvist@students.example.edu,Fall 2026 - Learning Commons,PSYC 1010-01,10/12/2026,9:30,1:00,L. Haddad,In Person
+881754,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,09/11/2026,17:00,30 min,R. Tran,In Person
+881755,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Fall 2026 - Learning Commons,Ccis 2310,10/09/2026,19:30,45 min,A. Novak,In Person
+881757,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Fall 2026 - Learning Commons,CCIS 2310-01,11/12/2026,19:00,60 min,K. Mills,In Person
+881759,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010 Sec 2,11/13/2026,19:30,60 min,R. Tran,Online
+881760,"Chowdhury, Marco",marco.chowdhury@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,10/22/2026,17:30,1:30,L. Haddad,Online
+881761,"Zimmerman, Kira",kira.zimmerman@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-02,11/19/2026,14:30,90 min,A. Novak,In Person
+881764,"Zimmerman, Kira",kira.zimmerman@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-02,10/01/2026,9:00,1:00,S. Bauer,In Person
+881766,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/25/2026,10:00,90 min,S. Bauer,In Person
+881767,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,10/08/2026,19:30,60 min,S. Bauer,F2F
+881769,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/22/2026,12:30,60 min,L. Haddad,In Person
+881772,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010,10/30/2026,14:00,90 min,T. Cole,In Person
+881774,"Holloway, Gabe",gabe.holloway@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,10/16/2026,18:00,0:45,S. Bauer,Online
+881776,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Learning Commons,ECON2020 Sec 1,10/16/2026,13:30,60 min,M. Osei,Online
+881779,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,09/11/2026,12:00,1:00,L. Haddad,In Person
+881781,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,10/15/2026,18:30,1:00,S. Bauer,Online
+881783,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Learning Commons,ECON2020 Sec 1,10/28/2026,18:00,60 min,R. Tran,In Person
+881784,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Learning Commons,ECON2020,11/11/2026,18:30,45 min,R. Tran,In Person
+881786,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Math & Science Lab,MATH1110 Sec 1,10/20/2026,17:00,90 min,J. Park,Online
+881788,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,10/26/2026,17:30,90 min,R. Tran,Online
+881789,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1110-01,09/16/2026,12:00,60 min,L. Haddad,In Person
+881790,"Xu, Uma",uma.xu@students.example.edu,Fall 2026 - Math & Science Lab,Math 1110,10/13/2026,19:00,60 min,T. Cole,In Person
+881791,"Delgado, Carla",carla.delgado@students.example.edu,Fall 2026 - Math & Science Lab,BIOL 1610-01,10/21/2026,13:30,45 min,T. Cole,In Person
+881793,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,10/30/2026,11:00,60 min,M. Osei,In Person
+881795,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,11/10/2026,9:00,1:30,M. Osei,In Person
+881797,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,10/06/2026,12:00,60 min,S. Bauer,In Person
+881800,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-01,09/18/2026,18:00,0:45,S. Bauer,In Person
+881801,"Jovanovic, Luis",luis.jovanovic2@students.example.edu,Fall 2026 - Learning Commons,ACCT 2010-01,11/04/2026,11:00,60 min,S. Bauer,In Person
+881802,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,10/16/2026,10:00,0:45,T. Cole,F2F
+881803,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-03,10/09/2026,9:30,60 min,K. Mills,In Person
+881805,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,11/13/2026,12:00,45 min,K. Mills,In Person
+881807,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-03,11/13/2026,19:00,60 min,J. Park,Online
+881810,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,10/14/2026,16:00,90 min,K. Mills,In Person
+881811,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,11/10/2026,9:30,90 min,A. Novak,Online
+881813,"Ekwueme, Nia",nia.ekwueme@students.example.edu,Fall 2026 - Math & Science Lab,MATH 1510-01,09/09/2026,17:00,60 min,T. Cole,Online
+881816,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2026 - Learning Commons,ECON2020 Sec 1,09/08/2026,9:30,60 min,S. Bauer,In Person
+881818,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,11/16/2026,16:00,30 min,R. Tran,In Person
+881820,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-02,10/09/2026,14:00,60 min,J. Park,Online
+881823,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2026 - Learning Commons,ENGL 1010-02,10/22/2026,14:00,60 min,L. Haddad,In Person
+881825,"Ortega, Sofia",sofia.ortega@students.example.edu,Fall 2026 - Learning Commons,ENGL1010,11/06/2026,18:30,60 min,M. Osei,Online
+881828,"Takahashi, Owen",owen.takahashi2@students.example.edu,Fall 2026 - Math & Science Lab,Math 1510,10/22/2026,19:00,45 min,M. Osei,In Person
+881829,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010,10/16/2026,13:00,0:30,K. Mills,Online
+881832,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2026 - Math & Science Lab,Stat 2010,11/16/2026,16:00,60 min,A. Novak,Online
+881834,"Silva, Quinn",quinn.silva@students.example.edu,Fall 2026 - Math & Science Lab,STAT2010,11/13/2026,12:30,60 min,S. Bauer,Online
+881835,"Lindqvist, Marco",marco.lindqvist@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,10/13/2026,11:00,60 min,L. Haddad,In Person
+881837,"Kim, Bianca",bianca.kim@students.example.edu,Fall 2026 - Learning Commons,Econ 2020,11/06/2026,13:00,60 min,L. Haddad,Online
+881838,"Kim, Bianca",bianca.kim@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,09/14/2026,16:00,45 min,R. Tran,In Person
+881841,"Kim, Bianca",bianca.kim@students.example.edu,Fall 2026 - Learning Commons,ECON2020,10/27/2026,19:30,90 min,L. Haddad,In Person
+881844,"Kim, Bianca",bianca.kim@students.example.edu,Fall 2026 - Learning Commons,ECON 2020-01,10/29/2026,19:30,1:00,S. Bauer,In Person
+881847,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,10/13/2026,13:30,60 min,R. Tran,In Person
+881849,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2026 - Math & Science Lab,PHYS2010 Sec 1,10/09/2026,15:00,60 min,T. Cole,Online
+881850,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2026 - Math & Science Lab,Phys 2010,09/11/2026,13:30,45 min,K. Mills,In Person
+881852,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,09/09/2026,15:30,60 min,A. Novak,In Person
+881853,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2026 - Math & Science Lab,PHYS 2010-01,10/21/2026,14:00,1:30,R. Tran,In Person
+881854,"Alvarez, Hana",hana.alvarez@students.example.edu,Fall 2026 - Learning Commons,Engl 1010,09/10/2026,17:00,60 min,A. Novak,Online
+880013,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Learning Commons,Ccis 1510,10/15/2025,18:30,1:30,K. Mills,Online
+999001,"Guest, Walk-In",visitor@gmail.example,Fall 2025 - Math & Science Lab,STAT 2010-01,11/17/2025,16:00,30 min,K. Mills,In Person
+999002,"Patel, Noah",noah.patel@students.example.edu,Fall 2025 - Math & Science Lab,Study Group,09/22/2025,13:30,1:00,S. Bauer,In Person

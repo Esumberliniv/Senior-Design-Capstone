@@ -1,0 +1,301 @@
+SPRIDEN_ID,FIRST_NAME,LAST_NAME,EMAIL,CLASS_LEVEL,MAJOR
+A00447947,Wen,Silva,wen.silva@students.example.edu,Freshman,Accounting
+A00154583,Kira,Okafor,kira.okafor@students.example.edu,Freshman,Undeclared
+A00290514,Jade,Ekwueme,jade.ekwueme@students.example.edu,Sophomore,Business Administration
+A00044462,Hana,Kim,hana.kim@students.example.edu,Freshman,Business Administration
+A00448180,Hiro,Castillo,hiro.castillo@students.example.edu,Sophomore,Mechanical Engineering
+A00847547,Kofi,Ekwueme,kofi.ekwueme@students.example.edu,Senior,Chemistry
+A00748000,Noah,Patel,noah.patel@students.example.edu,Junior,Business Administration
+A00429407,Owen,Yilmaz,owen.yilmaz@students.example.edu,Sophomore,English
+A00997544,Zane,Castillo,zane.castillo@students.example.edu,Freshman,Mechanical Engineering
+A00779738,Maya,Garcia,maya.garcia@students.example.edu,Junior,Accounting
+A00268543,Theo,Yilmaz,theo.yilmaz@students.example.edu,Freshman,Psychology
+A00557255,Dana,Jensen,dana.jensen@students.example.edu,Junior,Accounting
+A00770429,Rosa,Huang,rosa.huang@students.example.edu,Freshman,Accounting
+A00575176,Rosa,Jovanovic,rosa.jovanovic@students.example.edu,Junior,Psychology
+A00529834,Noah,Lindqvist,noah.lindqvist@students.example.edu,Junior,Mathematics
+A00916580,Dana,Zimmerman,dana.zimmerman@students.example.edu,Junior,English
+A00461804,Val,Ibrahim,val.ibrahim@students.example.edu,Freshman,Computer Information Systems
+A00812470,Jade,Lopez,jade.lopez@students.example.edu,Sophomore,Nursing
+A00119494,Omar,Ellison,omar.ellison@students.example.edu,Senior,Psychology
+A00904444,Gabe,Kowalski,gabe.kowalski@students.example.edu,Freshman,Psychology
+A00265049,Uma,Ekwueme,uma.ekwueme@students.example.edu,Sophomore,Business Administration
+A00761692,Wen,Fontaine,wen.fontaine@students.example.edu,Freshman,Biology
+A00066458,Owen,Petrov,owen.petrov@students.example.edu,Senior,Computer Information Systems
+A00021307,Reza,Patel,reza.patel@students.example.edu,Junior,Business Administration
+A00451207,Noah,Chowdhury,noah.chowdhury@students.example.edu,Freshman,Computer Information Systems
+A00672802,Priya,Fontaine,priya.fontaine@students.example.edu,Sophomore,Psychology
+A00899952,Rosa,Underwood,rosa.underwood@students.example.edu,Junior,Mechanical Engineering
+A00687962,Val,Reyes,val.reyes@students.example.edu,Sophomore,Computer Information Systems
+A00585507,Grace,Gutierrez,grace.gutierrez@students.example.edu,Junior,Nursing
+A00502236,Kofi,Lopez,kofi.lopez@students.example.edu,Freshman,Accounting
+A00378441,Reza,Sato,reza.sato@students.example.edu,Junior,Business Administration
+A00576952,Zane,Dawson,zane.dawson@students.example.edu,Junior,Mathematics
+A00910754,Hiro,Brennan,hiro.brennan@students.example.edu,Sophomore,Undeclared
+A00468110,Tara,Mbeki,tara.mbeki@students.example.edu,Freshman,English
+A00951704,Omar,Ekwueme,omar.ekwueme@students.example.edu,Freshman,English
+A00944706,Sofia,Okafor,sofia.okafor@students.example.edu,Junior,Accounting
+A00367509,Ben,Gutierrez,ben.gutierrez@students.example.edu,Freshman,English
+A00107051,Alex,Silva,alex.silva@students.example.edu,Freshman,Mechanical Engineering
+A00833726,Paige,Kowalski,paige.kowalski@students.example.edu,Sophomore,Accounting
+A00468299,Tara,Castillo,tara.castillo@students.example.edu,Junior,Computer Information Systems
+A00683414,Kofi,Gutierrez,kofi.gutierrez@students.example.edu,Sophomore,Mathematics
+A00903459,Nia,Garcia,nia.garcia@students.example.edu,Sophomore,Psychology
+A00648307,Alex,Ibrahim,alex.ibrahim@students.example.edu,Freshman,Business Administration
+A00946947,Owen,Takahashi,owen.takahashi@students.example.edu,Junior,Computer Information Systems
+A00250842,Will,Banerjee,will.banerjee@students.example.edu,Sophomore,Chemistry
+A00960478,Paige,Underwood,paige.underwood@students.example.edu,Freshman,Chemistry
+A00842319,Carla,Kim,carla.kim@students.example.edu,Freshman,Chemistry
+A00166198,Uma,Zimmerman,uma.zimmerman@students.example.edu,Junior,Chemistry
+A00778529,Lena,Okafor,lena.okafor@students.example.edu,Junior,Nursing
+A00929272,Fatima,Nguyen,fatima.nguyen@students.example.edu,Junior,English
+A00829773,Caleb,Delgado,caleb.delgado@students.example.edu,Senior,Psychology
+A00815301,Ben,Petrov,ben.petrov@students.example.edu,Sophomore,Undeclared
+A00366720,Owen,Ibrahim,owen.ibrahim@students.example.edu,Sophomore,Business Administration
+A00142679,Kira,Underwood,kira.underwood@students.example.edu,Senior,Computer Information Systems
+A00840921,Maya,Dawson,maya.dawson@students.example.edu,Freshman,Business Administration
+A00213588,Tara,Lopez,tara.lopez@students.example.edu,Junior,Computer Information Systems
+A00138391,Grace,Gutierrez,grace.gutierrez2@students.example.edu,Junior,Biology
+A00070855,Yara,Huang,yara.huang@students.example.edu,Junior,Mathematics
+A00923519,Will,Ortega,will.ortega@students.example.edu,Senior,Undeclared
+A00239652,Rosa,Abbott,rosa.abbott@students.example.edu,Freshman,Biology
+A00267277,Priya,Kim,priya.kim@students.example.edu,Sophomore,Business Administration
+A00653961,Omar,Zimmerman,omar.zimmerman@students.example.edu,Sophomore,Nursing
+A00560208,Rosa,Nakamura,rosa.nakamura@students.example.edu,Sophomore,Mathematics
+A00543327,Paige,Delgado,paige.delgado@students.example.edu,Sophomore,Nursing
+A00851293,Ivan,Whitfield,ivan.whitfield@students.example.edu,Junior,Psychology
+A00183257,Quinn,Kim,quinn.kim@students.example.edu,Senior,Biology
+A00649736,Tara,Kowalski,tara.kowalski@students.example.edu,Sophomore,Psychology
+A00850550,Eli,Alvarez,eli.alvarez@students.example.edu,Junior,Biology
+A00880225,Sofia,Brennan,sofia.brennan@students.example.edu,Sophomore,Accounting
+A00826123,Wen,Whitfield,wen.whitfield@students.example.edu,Senior,Computer Information Systems
+A00559764,Rosa,Garcia,rosa.garcia@students.example.edu,Sophomore,Computer Information Systems
+A00806987,Reza,Banerjee,reza.banerjee@students.example.edu,Sophomore,Psychology
+A00852658,Fatima,Takahashi,fatima.takahashi@students.example.edu,Junior,Chemistry
+A00821313,Xavier,Ortega,xavier.ortega@students.example.edu,Senior,Mathematics
+A00130466,Alex,Holloway,alex.holloway@students.example.edu,Sophomore,Psychology
+A00907923,Fatima,Dawson,fatima.dawson@students.example.edu,Sophomore,Computer Information Systems
+A00414171,Grace,Underwood,grace.underwood@students.example.edu,Sophomore,Mechanical Engineering
+A00662994,Xavier,Kowalski,xavier.kowalski@students.example.edu,Junior,English
+A00501473,Rosa,Ekwueme,rosa.ekwueme@students.example.edu,Sophomore,Nursing
+A00376586,Luis,Jovanovic,luis.jovanovic@students.example.edu,Senior,Business Administration
+A00864884,Jade,Dawson,jade.dawson@students.example.edu,Senior,Psychology
+A00411705,Victor,Garcia,victor.garcia@students.example.edu,Junior,Nursing
+A00823421,Omar,Rossi,omar.rossi@students.example.edu,Senior,Biology
+A00789103,Theo,Whitfield,theo.whitfield@students.example.edu,Junior,Psychology
+A00337933,Alex,Castillo,alex.castillo@students.example.edu,Sophomore,Nursing
+A00856067,Nia,Kim,nia.kim@students.example.edu,Freshman,Accounting
+A00041807,Will,Castillo,will.castillo@students.example.edu,Junior,Psychology
+A00700908,Yara,Banerjee,yara.banerjee@students.example.edu,Freshman,Mechanical Engineering
+A00500360,Quinn,Dawson,quinn.dawson@students.example.edu,Senior,Psychology
+A00298333,Owen,Quintero,owen.quintero@students.example.edu,Freshman,English
+A00760698,Maya,Ibrahim,maya.ibrahim@students.example.edu,Senior,Psychology
+A00204362,Ben,Zimmerman,ben.zimmerman@students.example.edu,Freshman,Nursing
+A00470174,Paige,Xu,paige.xu@students.example.edu,Sophomore,Nursing
+A00428492,Fatima,Sato,fatima.sato@students.example.edu,Sophomore,Business Administration
+A00165660,Hana,Reyes,hana.reyes@students.example.edu,Freshman,English
+A00153573,Isla,Yilmaz,isla.yilmaz@students.example.edu,Junior,Biology
+A00062801,Victor,Rossi,victor.rossi@students.example.edu,Junior,English
+A00147495,Ben,Silva,ben.silva@students.example.edu,Junior,Computer Information Systems
+A00294467,Caleb,Ibrahim,caleb.ibrahim@students.example.edu,Senior,Psychology
+A00904451,Kofi,Ortega,kofi.ortega@students.example.edu,Senior,Mechanical Engineering
+A00433536,Owen,Yilmaz,owen.yilmaz2@students.example.edu,Freshman,Nursing
+A00863587,Rosa,Mbeki,rosa.mbeki@students.example.edu,Freshman,Chemistry
+A00274124,Wen,Takahashi,wen.takahashi@students.example.edu,Junior,Biology
+A00871679,Kira,Holloway,kira.holloway@students.example.edu,Junior,Mechanical Engineering
+A00539020,Owen,Ibrahim,owen.ibrahim2@students.example.edu,Freshman,English
+A00539551,Owen,Dawson,owen.dawson@students.example.edu,Junior,Undeclared
+A00584604,Ana,Brennan,ana.brennan@students.example.edu,Junior,Nursing
+A00752680,Priya,Zimmerman,priya.zimmerman@students.example.edu,Sophomore,Psychology
+A00144511,Maya,Fontaine,maya.fontaine@students.example.edu,Freshman,Business Administration
+A00852277,Dev,Sato,dev.sato@students.example.edu,Sophomore,Accounting
+A00758322,Uma,Ekwueme,uma.ekwueme2@students.example.edu,Senior,Nursing
+A00269254,Ben,Jovanovic,ben.jovanovic@students.example.edu,Senior,Computer Information Systems
+A00137467,Alex,Banerjee,alex.banerjee@students.example.edu,Sophomore,Psychology
+A00054358,Will,Petrov,will.petrov@students.example.edu,Freshman,Chemistry
+A00979684,Maya,Alvarez,maya.alvarez@students.example.edu,Junior,Chemistry
+A00368597,Sofia,Kim,sofia.kim@students.example.edu,Freshman,English
+A00869308,Dana,Fischer,dana.fischer@students.example.edu,Senior,Nursing
+A00954186,Jamal,Petrov,jamal.petrov@students.example.edu,Senior,Mechanical Engineering
+A00724626,Caleb,Yilmaz,caleb.yilmaz@students.example.edu,Freshman,Mathematics
+A00735895,Reza,Castillo,reza.castillo@students.example.edu,Senior,Undeclared
+A00508406,Carla,Whitfield,carla.whitfield@students.example.edu,Senior,English
+A00422880,Dana,Quintero,dana.quintero@students.example.edu,Sophomore,Undeclared
+A00354594,Wen,Patel,wen.patel@students.example.edu,Freshman,Undeclared
+A00596184,Elena,Patel,elena.patel@students.example.edu,Junior,Undeclared
+A00143695,Jamal,Huang,jamal.huang@students.example.edu,Junior,Undeclared
+A00865115,Owen,Ellison,owen.ellison@students.example.edu,Senior,Business Administration
+A00472930,Owen,Jovanovic,owen.jovanovic@students.example.edu,Sophomore,English
+A00273748,Femi,Jensen,femi.jensen@students.example.edu,Freshman,Accounting
+A00953114,Ivan,Dawson,ivan.dawson@students.example.edu,Senior,Biology
+A00101987,Jade,Iverson,jade.iverson@students.example.edu,Junior,Undeclared
+A00422394,Sofia,Patel,sofia.patel@students.example.edu,Sophomore,Accounting
+A00632540,Xavier,Vasquez,xavier.vasquez@students.example.edu,Junior,Biology
+A00882850,Val,Fontaine,val.fontaine@students.example.edu,Freshman,Biology
+A00315034,Lena,Banerjee,lena.banerjee@students.example.edu,Junior,Biology
+A00215799,Fatima,Ekwueme,fatima.ekwueme@students.example.edu,Junior,Mathematics
+A00086977,Owen,Banerjee,owen.banerjee@students.example.edu,Freshman,Business Administration
+A00547230,Paige,Lopez,paige.lopez@students.example.edu,Senior,English
+A00419576,Quinn,Lopez,quinn.lopez@students.example.edu,Sophomore,Nursing
+A00087630,Yara,Dawson,yara.dawson@students.example.edu,Junior,Nursing
+A00925132,Lena,Yilmaz,lena.yilmaz@students.example.edu,Freshman,Nursing
+A00515710,Uma,Kim,uma.kim@students.example.edu,Freshman,Computer Information Systems
+A00385062,Marco,Garcia,marco.garcia@students.example.edu,Sophomore,Undeclared
+A00592470,Dev,Takahashi,dev.takahashi@students.example.edu,Senior,Undeclared
+A00966986,Rosa,Fischer,rosa.fischer@students.example.edu,Sophomore,Accounting
+A00446235,Wen,Ekwueme,wen.ekwueme@students.example.edu,Freshman,Business Administration
+A00038835,Dana,Castillo,dana.castillo@students.example.edu,Junior,Biology
+A00356125,Omar,Ellison,omar.ellison2@students.example.edu,Junior,Business Administration
+A00493388,Fatima,Holloway,fatima.holloway@students.example.edu,Freshman,Computer Information Systems
+A00900444,Femi,Moreau,femi.moreau@students.example.edu,Sophomore,Computer Information Systems
+A00969326,Nia,Reyes,nia.reyes@students.example.edu,Senior,Nursing
+A00309014,Zane,Moreau,zane.moreau@students.example.edu,Senior,English
+A00918901,Maya,Moreau,maya.moreau@students.example.edu,Freshman,Mathematics
+A00538915,Hiro,Castillo,hiro.castillo2@students.example.edu,Sophomore,Accounting
+A00387213,Ivan,Mbeki,ivan.mbeki@students.example.edu,Freshman,Computer Information Systems
+A00752198,Sam,Abbott,sam.abbott@students.example.edu,Senior,Nursing
+A00663731,Hiro,Xu,hiro.xu@students.example.edu,Sophomore,Chemistry
+A00800654,Xavier,Mbeki,xavier.mbeki@students.example.edu,Junior,Psychology
+A00140519,Tara,Moreau,tara.moreau@students.example.edu,Senior,Biology
+A00888030,Femi,Delgado,femi.delgado@students.example.edu,Senior,Mechanical Engineering
+A00240140,Nia,Gutierrez,nia.gutierrez@students.example.edu,Freshman,Undeclared
+A00822543,Isla,Gutierrez,isla.gutierrez@students.example.edu,Freshman,Mathematics
+A00966857,Alex,Petrov,alex.petrov@students.example.edu,Sophomore,Business Administration
+A00433496,Zoe,Ortega,zoe.ortega@students.example.edu,Junior,Biology
+A00203769,Hiro,Castillo,hiro.castillo3@students.example.edu,Junior,Chemistry
+A00018925,Owen,Delgado,owen.delgado@students.example.edu,Senior,Mathematics
+A00967989,Val,Jovanovic,val.jovanovic@students.example.edu,Sophomore,Business Administration
+A00377758,Theo,Kowalski,theo.kowalski@students.example.edu,Senior,Undeclared
+A00281630,Carla,Ekwueme,carla.ekwueme@students.example.edu,Freshman,Psychology
+A00074001,Reza,Brennan,reza.brennan@students.example.edu,Freshman,Mechanical Engineering
+A00796288,Alex,Gutierrez,alex.gutierrez@students.example.edu,Sophomore,Accounting
+A00537680,Jade,Jensen,jade.jensen@students.example.edu,Junior,Chemistry
+A00884185,Elena,Ellison,elena.ellison@students.example.edu,Junior,Mechanical Engineering
+A00171030,Sofia,Nakamura,sofia.nakamura@students.example.edu,Senior,Mathematics
+A00567304,Ben,Silva,ben.silva2@students.example.edu,Senior,Mathematics
+A00290184,Jade,Petrov,jade.petrov@students.example.edu,Junior,Business Administration
+A00678603,Hana,Garcia,hana.garcia@students.example.edu,Senior,Chemistry
+A00193931,Lena,Ibrahim,lena.ibrahim@students.example.edu,Senior,Computer Information Systems
+A00352049,Sam,Petrov,sam.petrov@students.example.edu,Junior,Mathematics
+A00200161,Grace,Whitfield,grace.whitfield@students.example.edu,Freshman,Computer Information Systems
+A00269240,Grace,Jovanovic,grace.jovanovic@students.example.edu,Sophomore,Accounting
+A00608694,Bianca,Chowdhury,bianca.chowdhury@students.example.edu,Freshman,Chemistry
+A00868260,Theo,Silva,theo.silva@students.example.edu,Junior,Computer Information Systems
+A00351586,Zoe,Ellison,zoe.ellison@students.example.edu,Sophomore,Computer Information Systems
+A00089656,Ivan,Moreau,ivan.moreau@students.example.edu,Senior,Chemistry
+A00437233,Gabe,Brennan,gabe.brennan@students.example.edu,Sophomore,Psychology
+A00714164,Hana,Quintero,hana.quintero@students.example.edu,Junior,Mathematics
+A00736902,Priya,Vasquez,priya.vasquez@students.example.edu,Sophomore,Accounting
+A00502827,Zane,Vasquez,zane.vasquez@students.example.edu,Senior,English
+A00324005,Sam,Brennan,sam.brennan@students.example.edu,Freshman,Psychology
+A00574771,Fatima,Kim,fatima.kim@students.example.edu,Senior,English
+A00755140,Omar,Garcia,omar.garcia@students.example.edu,Freshman,Undeclared
+A00048208,Elena,Huang,elena.huang@students.example.edu,Junior,Chemistry
+A00732241,Omar,Ellison,omar.ellison3@students.example.edu,Freshman,Chemistry
+A00242586,Isla,Vasquez,isla.vasquez@students.example.edu,Junior,Psychology
+A00137164,Nia,Brennan,nia.brennan@students.example.edu,Freshman,Undeclared
+A00731107,Paige,Gutierrez,paige.gutierrez@students.example.edu,Junior,Mechanical Engineering
+A00011393,Val,Sato,val.sato@students.example.edu,Senior,Accounting
+A00717537,Omar,Kim,omar.kim@students.example.edu,Senior,Accounting
+A00856749,Marco,Huang,marco.huang@students.example.edu,Junior,Accounting
+A00423878,Wen,Nakamura,wen.nakamura@students.example.edu,Senior,Nursing
+A00931810,Zoe,Jensen,zoe.jensen@students.example.edu,Freshman,Mechanical Engineering
+A00501154,Ivan,Patel,ivan.patel@students.example.edu,Senior,English
+A00956980,Lena,Underwood,lena.underwood@students.example.edu,Freshman,Computer Information Systems
+A00748270,Ivan,Kim,ivan.kim@students.example.edu,Senior,Biology
+A00750961,Carla,Lindqvist,carla.lindqvist@students.example.edu,Junior,Accounting
+A00170088,Gabe,Takahashi,gabe.takahashi@students.example.edu,Sophomore,Mechanical Engineering
+A00231084,Reza,Ortega,reza.ortega@students.example.edu,Sophomore,Psychology
+A00133316,Ben,Huang,ben.huang@students.example.edu,Freshman,Business Administration
+A00363462,Jamal,Fontaine,jamal.fontaine@students.example.edu,Senior,Psychology
+A00988124,Owen,Jovanovic,owen.jovanovic2@students.example.edu,Sophomore,Nursing
+A00814206,Sofia,Rossi,sofia.rossi@students.example.edu,Freshman,Accounting
+A00546580,Ben,Kowalski,ben.kowalski@students.example.edu,Freshman,Computer Information Systems
+A00466711,Will,Garcia,will.garcia@students.example.edu,Senior,Mechanical Engineering
+A00121237,Fatima,Fontaine,fatima.fontaine@students.example.edu,Junior,Mathematics
+A00425219,Omar,Kowalski,omar.kowalski@students.example.edu,Sophomore,Business Administration
+A00813986,Wen,Huang,wen.huang@students.example.edu,Senior,English
+A00206986,Omar,Yilmaz,omar.yilmaz@students.example.edu,Junior,Undeclared
+A00651012,Hana,Ellison,hana.ellison@students.example.edu,Freshman,Business Administration
+A00522799,Luis,Garcia,luis.garcia@students.example.edu,Senior,Computer Information Systems
+A00666723,Will,Sato,will.sato@students.example.edu,Senior,Mechanical Engineering
+A00557485,Owen,Quintero,owen.quintero2@students.example.edu,Senior,Undeclared
+A00220831,Elena,Ekwueme,elena.ekwueme@students.example.edu,Freshman,Chemistry
+A00483585,Dev,Whitfield,dev.whitfield@students.example.edu,Junior,Business Administration
+A00909408,Ana,Patel,ana.patel@students.example.edu,Freshman,Accounting
+A00784959,Kofi,Garcia,kofi.garcia@students.example.edu,Sophomore,Mechanical Engineering
+A00377266,Priya,Zimmerman,priya.zimmerman2@students.example.edu,Freshman,Mechanical Engineering
+A00494450,Maya,Silva,maya.silva@students.example.edu,Senior,Undeclared
+A00079242,Isla,Brennan,isla.brennan@students.example.edu,Senior,Mechanical Engineering
+A00258327,Tara,Petrov,tara.petrov@students.example.edu,Sophomore,Mechanical Engineering
+A00967662,Dana,Quintero,dana.quintero2@students.example.edu,Freshman,Nursing
+A00736400,Eli,Kim,eli.kim@students.example.edu,Junior,Mathematics
+A00888221,Theo,Kim,theo.kim@students.example.edu,Sophomore,Nursing
+A00289983,Marco,Gutierrez,marco.gutierrez@students.example.edu,Junior,Psychology
+A00639819,Maya,Patel,maya.patel@students.example.edu,Freshman,Accounting
+A00011613,Isla,Lopez,isla.lopez@students.example.edu,Junior,Mechanical Engineering
+A00410720,Ben,Okafor,ben.okafor@students.example.edu,Junior,Business Administration
+A00769722,Val,Nguyen,val.nguyen@students.example.edu,Sophomore,Biology
+A00833020,Zane,Vasquez,zane.vasquez2@students.example.edu,Freshman,English
+A00946592,Ana,Ekwueme,ana.ekwueme@students.example.edu,Freshman,Chemistry
+A00190365,Tara,Chowdhury,tara.chowdhury@students.example.edu,Freshman,Computer Information Systems
+A00185109,Priya,Jensen,priya.jensen@students.example.edu,Junior,Mechanical Engineering
+A00761345,Lena,Ortega,lena.ortega@students.example.edu,Freshman,Biology
+A00040167,Quinn,Garcia,quinn.garcia@students.example.edu,Freshman,Accounting
+A00378688,Bianca,Sato,bianca.sato@students.example.edu,Senior,Business Administration
+A00612418,Grace,Kim,grace.kim@students.example.edu,Freshman,Psychology
+A00349324,Gabe,Lopez,gabe.lopez@students.example.edu,Junior,Psychology
+A00477178,Jade,Gutierrez,jade.gutierrez@students.example.edu,Sophomore,Business Administration
+A00234221,Wen,Holloway,wen.holloway@students.example.edu,Sophomore,Chemistry
+A00294025,Eli,Takahashi,eli.takahashi@students.example.edu,Sophomore,Mathematics
+A00462327,Zane,Delgado,zane.delgado@students.example.edu,Sophomore,Nursing
+A00067662,Tara,Iverson,tara.iverson@students.example.edu,Freshman,Mathematics
+A00053073,Tara,Petrov,tara.petrov2@students.example.edu,Senior,Nursing
+A00080089,Sofia,Patel,sofia.patel2@students.example.edu,Junior,Biology
+A00198932,Val,Abbott,val.abbott@students.example.edu,Junior,Accounting
+A00990501,Carla,Mbeki,carla.mbeki@students.example.edu,Sophomore,Psychology
+A00637224,Eli,Patel,eli.patel@students.example.edu,Senior,Undeclared
+A00022751,Bianca,Patel,bianca.patel@students.example.edu,Sophomore,Business Administration
+A00050996,Grace,Okafor,grace.okafor@students.example.edu,Freshman,Accounting
+A00791797,Kofi,Nakamura,kofi.nakamura@students.example.edu,Freshman,Psychology
+A00317488,Theo,Vasquez,theo.vasquez@students.example.edu,Senior,Chemistry
+A00166760,Reza,Sato,reza.sato2@students.example.edu,Freshman,Accounting
+A00897707,Victor,Brennan,victor.brennan@students.example.edu,Sophomore,Mechanical Engineering
+A00761480,Jade,Lindqvist,jade.lindqvist@students.example.edu,Junior,Mathematics
+A00900288,Marco,Chowdhury,marco.chowdhury@students.example.edu,Junior,Accounting
+A00391029,Ben,Okafor,ben.okafor2@students.example.edu,Freshman,Business Administration
+A00631498,Nia,Petrov,nia.petrov@students.example.edu,Junior,Nursing
+A00152627,Zane,Takahashi,zane.takahashi@students.example.edu,Sophomore,Undeclared
+A00721208,Caleb,Castillo,caleb.castillo@students.example.edu,Senior,Mathematics
+A00672989,Kira,Zimmerman,kira.zimmerman@students.example.edu,Sophomore,Psychology
+A00555030,Gabe,Nguyen,gabe.nguyen@students.example.edu,Sophomore,Nursing
+A00529265,Gabe,Holloway,gabe.holloway@students.example.edu,Sophomore,Biology
+A00753460,Uma,Xu,uma.xu@students.example.edu,Senior,Psychology
+A00641776,Lena,Fischer,lena.fischer@students.example.edu,Sophomore,Accounting
+A00495441,Carla,Delgado,carla.delgado@students.example.edu,Freshman,Undeclared
+A00439558,Luis,Jovanovic,luis.jovanovic2@students.example.edu,Senior,Biology
+A00242817,Nia,Ekwueme,nia.ekwueme@students.example.edu,Senior,Nursing
+A00346747,Theo,Abbott,theo.abbott@students.example.edu,Junior,Psychology
+A00961056,Lena,Lopez,lena.lopez@students.example.edu,Freshman,Accounting
+A00615842,Nia,Alvarez,nia.alvarez@students.example.edu,Freshman,Nursing
+A00147824,Sofia,Ortega,sofia.ortega@students.example.edu,Senior,English
+A00334456,Owen,Takahashi,owen.takahashi2@students.example.edu,Senior,Biology
+A00389926,Quinn,Silva,quinn.silva@students.example.edu,Sophomore,Business Administration
+A00871999,Carla,Lopez,carla.lopez@students.example.edu,Junior,Biology
+A00800497,Sofia,Abbott,sofia.abbott@students.example.edu,Senior,English
+A00508620,Caleb,Takahashi,caleb.takahashi@students.example.edu,Junior,Mechanical Engineering
+A00416580,Priya,Dawson,priya.dawson@students.example.edu,Sophomore,Nursing
+A00771775,Wen,Sato,wen.sato@students.example.edu,Junior,Undeclared
+A00464943,Kofi,Castillo,kofi.castillo@students.example.edu,Freshman,Undeclared
+A00376562,Yara,Okafor,yara.okafor@students.example.edu,Sophomore,Psychology
+A00237200,Nia,Mbeki,nia.mbeki@students.example.edu,Sophomore,Accounting
+A00106206,Marco,Lindqvist,marco.lindqvist@students.example.edu,Sophomore,Mathematics
+A00559650,Caleb,Fontaine,caleb.fontaine@students.example.edu,Freshman,Accounting
+A00095991,Paige,Iverson,paige.iverson@students.example.edu,Sophomore,Nursing
+A00707343,Reza,Jensen,reza.jensen@students.example.edu,Junior,Undeclared
+A00529656,Jade,Nguyen,jade.nguyen@students.example.edu,Sophomore,Mechanical Engineering
+A00954178,Bianca,Kim,bianca.kim@students.example.edu,Junior,Business Administration
+A00512738,Victor,Jensen,victor.jensen@students.example.edu,Senior,Mechanical Engineering
+A00510975,Marco,Banerjee,marco.banerjee@students.example.edu,Freshman,Computer Information Systems
+A00989984,Hiro,Nakamura,hiro.nakamura@students.example.edu,Sophomore,Mathematics
+A00468174,Hana,Alvarez,hana.alvarez@students.example.edu,Junior,Accounting

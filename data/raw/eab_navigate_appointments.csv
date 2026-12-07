@@ -1,0 +1,231 @@
+Appointment ID,Student ID,Student Name,Appointment Date,Organizer,Reason,Status,Term
+NAV-5101,847547,Kofi Ekwueme,2025-11-14 14:00,Coach Rivers,Academic Planning,Showed,Fall 2025
+NAV-5102,847547,Kofi Ekwueme,2025-10-30 11:00,Coach Rivers,Major Exploration,No-Show,Fall 2025
+NAV-5103,429407,Owen Yilmaz,2025-11-17 13:30,Coach Yoon,Time Management,completed,202540
+NAV-5104,429407,Owen Yilmaz,2025-11-07 13:30,Coach Rivers,Study Skills,Completed,Fall 2025
+NAV-5105,575176,Rosa Jovanovic,2025-11-14 13:00,Coach Albright,Academic Planning,Showed,202540
+NAV-5106,A00575176,Rosa Jovanovic,2025-12-04 16:00,Coach Albright,Academic Planning,Canceled,FA25
+NAV-5107,A00687962,Val Reyes,2025-10-07 14:00,Coach Yoon,Time Management,Completed,FA25
+NAV-5108,A00687962,Val Reyes,2025-10-23 13:00,Coach Albright,Academic Planning,Showed,202540
+NAV-5109,687962,Val Reyes,2025-10-14 16:30,Coach Mendez,Study Skills,completed,FA25
+NAV-5110,778529,Lena Okafor,2025-11-14 10:30,Coach Yoon,Probation Check-in,Completed,FA25
+NAV-5111,A00778529,Lena Okafor,2025-10-17 14:30,Coach Yoon,Financial Aid Referral,Showed,Fall 2025
+NAV-5112,829773,Caleb Delgado,2025-11-04 09:30,Coach Mendez,Time Management,No Show,202540
+NAV-5113,815301,Ben Petrov,2025-11-28 11:00,Coach Albright,Probation Check-in,completed,Fall 2025
+NAV-5114,543327,Paige Delgado,2025-09-02 11:30,Coach Albright,Academic Planning,completed,202540
+NAV-5115,A00543327,Paige Delgado,2025-11-24 10:00,Coach Yoon,Study Skills,Completed,202540
+NAV-5116,880225,Sofia Brennan,2025-12-02 12:30,Coach Albright,Major Exploration,Showed,Fall 2025
+NAV-5117,826123,Wen Whitfield,2025-10-28 09:30,Coach Mendez,Probation Check-in,Canceled,Fall 2025
+NAV-5118,130466,Alex Holloway,2025-09-05 09:00,Coach Yoon,Major Exploration,Showed,202540
+NAV-5119,130466,Alex Holloway,2025-11-24 16:00,Coach Yoon,Study Skills,completed,FA25
+NAV-5120,337933,Alex Castillo,2025-12-04 11:00,Coach Rivers,Study Skills,completed,Fall 2025
+NAV-5121,428492,Fatima Sato,2025-10-03 12:00,Coach Mendez,Financial Aid Referral,Cancelled,Fall 2025
+NAV-5122,852277,Dev Sato,2025-10-31 10:30,Coach Albright,Financial Aid Referral,No Show,202540
+NAV-5123,852277,Dev Sato,2025-11-04 12:30,Coach Yoon,Academic Planning,Completed,Fall 2025
+NAV-5124,87630,Yara Dawson,2025-10-15 11:30,Coach Yoon,Probation Check-in,Canceled,202540
+NAV-5125,A00087630,Yara Dawson,2025-09-17 16:30,Coach Mendez,Financial Aid Referral,completed,Fall 2025
+NAV-5126,969326,Nia Reyes,2025-10-10 10:00,Coach Mendez,Academic Planning,Cancelled,Fall 2025
+NAV-5127,969326,Nia Reyes,2025-11-03 16:00,Coach Albright,Academic Planning,completed,FA25
+NAV-5128,969326,Nia Reyes,2025-10-15 11:30,Coach Albright,Major Exploration,completed,Fall 2025
+NAV-5129,A00269240,Grace Jovanovic,2025-11-20 11:30,Coach Rivers,Academic Planning,Showed,FA25
+NAV-5130,242586,Isla Vasquez,2025-09-17 09:00,Coach Yoon,Time Management,No-Show,Fall 2025
+NAV-5131,A00242586,Isla Vasquez,2025-09-19 11:00,Coach Mendez,Major Exploration,Showed,Fall 2025
+NAV-5132,242586,Isla Vasquez,2025-11-21 16:30,Coach Rivers,Major Exploration,Showed,Fall 2025
+NAV-5133,731107,Paige Gutierrez,2025-09-12 09:00,Coach Mendez,Academic Planning,No Show,FA25
+NAV-5134,731107,Paige Gutierrez,2025-10-15 15:30,Coach Mendez,Academic Planning,completed,Fall 2025
+NAV-5135,423878,Wen Nakamura,2025-10-24 12:30,Coach Rivers,Time Management,No-Show,Fall 2025
+NAV-5136,423878,Wen Nakamura,2025-10-17 14:30,Coach Mendez,Major Exploration,No Show,Fall 2025
+NAV-5137,363462,Jamal Fontaine,2025-10-03 10:00,Coach Yoon,Time Management,Showed,202540
+NAV-5138,425219,Omar Kowalski,2025-09-05 11:00,Coach Rivers,Probation Check-in,Completed,FA25
+NAV-5139,206986,Omar Yilmaz,2025-11-26 09:30,Coach Mendez,Study Skills,Showed,Fall 2025
+NAV-5140,206986,Omar Yilmaz,2025-10-20 13:30,Coach Yoon,Study Skills,Showed,Fall 2025
+NAV-5141,206986,Omar Yilmaz,2025-09-26 11:00,Coach Yoon,Academic Planning,completed,Fall 2025
+NAV-5142,557485,Owen Quintero,2025-10-03 10:00,Coach Albright,Financial Aid Referral,No-Show,Fall 2025
+NAV-5143,557485,Owen Quintero,2025-10-21 09:00,Coach Albright,Financial Aid Referral,Canceled,202540
+NAV-5144,784959,Kofi Garcia,2025-11-07 12:00,Coach Yoon,Major Exploration,Showed,202540
+NAV-5145,79242,Isla Brennan,2025-10-24 10:00,Coach Yoon,Financial Aid Referral,completed,FA25
+NAV-5146,258327,Tara Petrov,2025-12-03 11:00,Coach Yoon,Academic Planning,completed,Fall 2025
+NAV-5147,258327,Tara Petrov,2025-09-23 13:30,Coach Albright,Study Skills,Completed,Fall 2025
+NAV-5148,11613,Isla Lopez,2025-11-04 14:00,Coach Yoon,Major Exploration,completed,Fall 2025
+NAV-5149,11613,Isla Lopez,2025-11-25 13:00,Coach Mendez,Academic Planning,Completed,Fall 2025
+NAV-5150,11613,Isla Lopez,2025-10-03 10:30,Coach Rivers,Study Skills,No Show,FA25
+NAV-5151,769722,Val Nguyen,2025-10-27 15:30,Coach Rivers,Major Exploration,completed,202540
+NAV-5152,769722,Val Nguyen,2025-11-04 11:00,Coach Albright,Probation Check-in,completed,Fall 2025
+NAV-5153,769722,Val Nguyen,2025-11-21 11:30,Coach Albright,Major Exploration,completed,Fall 2025
+NAV-5154,462327,Zane Delgado,2025-09-04 14:30,Coach Mendez,Probation Check-in,Completed,202540
+NAV-5155,637224,Eli Patel,2025-11-17 10:00,Coach Yoon,Study Skills,Completed,Fall 2025
+NAV-5156,721208,Caleb Castillo,2025-12-05 09:30,Coach Yoon,Financial Aid Referral,Completed,Fall 2025
+NAV-5157,721208,Caleb Castillo,2025-12-03 11:30,Coach Yoon,Probation Check-in,completed,FA25
+NAV-5158,721208,Caleb Castillo,2025-09-25 14:00,Coach Albright,Financial Aid Referral,completed,Fall 2025
+NAV-5159,672989,Kira Zimmerman,2025-11-13 13:30,Coach Mendez,Academic Planning,completed,Fall 2025
+NAV-5160,A00439558,Luis Jovanovic,2025-09-30 15:30,Coach Rivers,Study Skills,Showed,Fall 2025
+NAV-5161,439558,Luis Jovanovic,2025-12-04 16:00,Coach Rivers,Time Management,Cancelled,Fall 2025
+NAV-5162,A00147824,Sofia Ortega,2025-10-27 10:30,Coach Albright,Financial Aid Referral,Showed,Fall 2025
+NAV-5163,147824,Sofia Ortega,2025-11-27 09:00,Coach Mendez,Academic Planning,Completed,Fall 2025
+NAV-5164,334456,Owen Takahashi,2025-11-07 12:00,Coach Albright,Time Management,No Show,Fall 2025
+NAV-5165,989984,Hiro Nakamura,2025-09-12 14:00,Coach Mendez,Study Skills,completed,FA25
+NAV-5166,989984,Hiro Nakamura,2025-11-28 15:00,Coach Yoon,Study Skills,Completed,Fall 2025
+NAV-5167,A00429407,Owen Yilmaz,2026-04-24 15:30,Coach Rivers,Time Management,Completed,Spring 2026
+NAV-5168,A00429407,Owen Yilmaz,2026-02-10 15:00,Coach Yoon,Academic Planning,Showed,Spring 2026
+NAV-5169,812470,Jade Lopez,2026-04-17 12:30,Coach Yoon,Time Management,Showed,202610
+NAV-5170,910754,Hiro Brennan,2026-02-18 16:30,Coach Albright,Time Management,Cancelled,SP26
+NAV-5171,910754,Hiro Brennan,2026-02-03 09:30,Coach Albright,Financial Aid Referral,Completed,202610
+NAV-5172,138391,Grace Gutierrez,2026-04-08 10:30,Coach Mendez,Probation Check-in,Completed,Spring 2026
+NAV-5173,A00138391,Grace Gutierrez,2026-01-26 11:30,Coach Rivers,Time Management,No-Show,SP26
+NAV-5174,880225,Sofia Brennan,2026-04-30 12:30,Coach Albright,Financial Aid Referral,No Show,SP26
+NAV-5175,880225,Sofia Brennan,2026-02-20 11:00,Coach Mendez,Time Management,completed,SP26
+NAV-5176,852658,Fatima Takahashi,2026-02-18 09:30,Coach Mendez,Study Skills,No Show,202610
+NAV-5177,376586,Luis Jovanovic,2026-04-07 10:00,Coach Rivers,Academic Planning,Completed,202610
+NAV-5178,376586,Luis Jovanovic,2026-02-20 15:00,Coach Yoon,Academic Planning,Completed,Spring 2026
+NAV-5179,376586,Luis Jovanovic,2026-03-13 15:00,Coach Albright,Financial Aid Referral,No Show,SP26
+NAV-5180,758322,Uma Ekwueme,2026-03-05 14:00,Coach Rivers,Probation Check-in,Showed,Spring 2026
+NAV-5181,758322,Uma Ekwueme,2026-02-27 13:00,Coach Albright,Time Management,Completed,SP26
+NAV-5182,979684,Maya Alvarez,2026-04-09 14:30,Coach Mendez,Major Exploration,completed,202610
+NAV-5183,979684,Maya Alvarez,2026-01-29 16:30,Coach Mendez,Academic Planning,completed,Spring 2026
+NAV-5184,A00979684,Maya Alvarez,2026-04-27 09:00,Coach Albright,Financial Aid Referral,No Show,Spring 2026
+NAV-5185,422880,Dana Quintero,2026-03-10 09:30,Coach Albright,Study Skills,Completed,202610
+NAV-5186,422880,Dana Quintero,2026-04-16 11:00,Coach Rivers,Academic Planning,Completed,SP26
+NAV-5187,953114,Ivan Dawson,2026-04-01 11:00,Coach Yoon,Study Skills,Completed,SP26
+NAV-5188,953114,Ivan Dawson,2026-02-27 14:00,Coach Rivers,Financial Aid Referral,Cancelled,SP26
+NAV-5189,953114,Ivan Dawson,2026-05-01 13:00,Coach Albright,Study Skills,Showed,SP26
+NAV-5190,422394,Sofia Patel,2026-03-31 09:00,Coach Albright,Major Exploration,Showed,SP26
+NAV-5191,A00422394,Sofia Patel,2026-02-16 09:00,Coach Rivers,Study Skills,Completed,202610
+NAV-5192,356125,Omar Ellison,2026-01-30 14:00,Coach Rivers,Financial Aid Referral,completed,SP26
+NAV-5193,356125,Omar Ellison,2026-03-10 12:00,Coach Mendez,Study Skills,Completed,202610
+NAV-5194,356125,Omar Ellison,2026-05-01 10:00,Coach Albright,Study Skills,No Show,202610
+NAV-5195,800654,Xavier Mbeki,2026-01-28 11:00,Coach Mendez,Study Skills,No-Show,202610
+NAV-5196,800654,Xavier Mbeki,2026-03-20 15:30,Coach Rivers,Study Skills,No Show,Spring 2026
+NAV-5197,A00140519,Tara Moreau,2026-04-27 13:30,Coach Rivers,Academic Planning,Completed,Spring 2026
+NAV-5198,140519,Tara Moreau,2026-04-14 11:30,Coach Mendez,Financial Aid Referral,No-Show,202610
+NAV-5199,A00678603,Hana Garcia,2026-04-15 09:30,Coach Albright,Financial Aid Referral,Completed,Spring 2026
+NAV-5200,678603,Hana Garcia,2026-04-06 11:30,Coach Rivers,Study Skills,Completed,202610
+NAV-5201,678603,Hana Garcia,2026-04-03 13:00,Coach Mendez,Probation Check-in,No Show,Spring 2026
+NAV-5202,736902,Priya Vasquez,2026-03-18 15:00,Coach Mendez,Probation Check-in,Completed,Spring 2026
+NAV-5203,736902,Priya Vasquez,2026-04-23 11:30,Coach Mendez,Study Skills,Completed,Spring 2026
+NAV-5204,574771,Fatima Kim,2026-04-27 15:30,Coach Mendez,Study Skills,completed,202610
+NAV-5205,574771,Fatima Kim,2026-02-13 10:30,Coach Albright,Study Skills,completed,SP26
+NAV-5206,231084,Reza Ortega,2026-01-23 12:30,Coach Mendez,Time Management,No-Show,202610
+NAV-5207,425219,Omar Kowalski,2026-02-25 16:00,Coach Rivers,Time Management,completed,SP26
+NAV-5208,A00206986,Omar Yilmaz,2026-01-23 10:00,Coach Mendez,Time Management,Completed,Spring 2026
+NAV-5209,206986,Omar Yilmaz,2026-01-29 10:30,Coach Yoon,Time Management,Showed,Spring 2026
+NAV-5210,206986,Omar Yilmaz,2026-04-15 12:30,Coach Yoon,Probation Check-in,No-Show,SP26
+NAV-5211,666723,Will Sato,2026-04-16 14:30,Coach Yoon,Major Exploration,No Show,Spring 2026
+NAV-5212,666723,Will Sato,2026-04-30 12:30,Coach Mendez,Academic Planning,completed,Spring 2026
+NAV-5213,736400,Eli Kim,2026-04-24 15:30,Coach Mendez,Academic Planning,Showed,Spring 2026
+NAV-5214,736400,Eli Kim,2026-03-02 11:30,Coach Mendez,Probation Check-in,Cancelled,202610
+NAV-5215,736400,Eli Kim,2026-02-05 10:00,Coach Yoon,Time Management,Showed,SP26
+NAV-5216,349324,Gabe Lopez,2026-03-13 10:00,Coach Rivers,Academic Planning,Showed,Spring 2026
+NAV-5217,349324,Gabe Lopez,2026-03-19 09:00,Coach Mendez,Major Exploration,Completed,SP26
+NAV-5218,349324,Gabe Lopez,2026-01-30 13:00,Coach Mendez,Academic Planning,Cancelled,Spring 2026
+NAV-5219,462327,Zane Delgado,2026-02-06 16:30,Coach Mendez,Major Exploration,completed,Spring 2026
+NAV-5220,462327,Zane Delgado,2026-02-09 13:30,Coach Albright,Academic Planning,No-Show,Spring 2026
+NAV-5221,462327,Zane Delgado,2026-03-02 09:00,Coach Mendez,Major Exploration,Showed,SP26
+NAV-5222,80089,Sofia Patel,2026-04-06 13:00,Coach Rivers,Probation Check-in,completed,Spring 2026
+NAV-5223,897707,Victor Brennan,2026-04-01 12:00,Coach Yoon,Major Exploration,Showed,SP26
+NAV-5224,897707,Victor Brennan,2026-04-02 15:00,Coach Mendez,Probation Check-in,completed,Spring 2026
+NAV-5225,A00555030,Gabe Nguyen,2026-03-20 15:30,Coach Rivers,Time Management,completed,Spring 2026
+NAV-5226,555030,Gabe Nguyen,2026-04-27 12:00,Coach Mendez,Time Management,Completed,SP26
+NAV-5227,A00529265,Gabe Holloway,2026-04-30 10:00,Coach Rivers,Academic Planning,completed,SP26
+NAV-5228,529265,Gabe Holloway,2026-02-03 12:00,Coach Yoon,Financial Aid Referral,completed,Spring 2026
+NAV-5229,529265,Gabe Holloway,2026-02-09 10:30,Coach Mendez,Academic Planning,No Show,Spring 2026
+NAV-5230,641776,Lena Fischer,2026-04-06 09:30,Coach Albright,Financial Aid Referral,Completed,Spring 2026
+NAV-5231,641776,Lena Fischer,2026-03-31 15:00,Coach Rivers,Major Exploration,completed,SP26
+NAV-5232,147824,Sofia Ortega,2026-03-27 12:00,Coach Albright,Major Exploration,Canceled,Spring 2026
+NAV-5233,147824,Sofia Ortega,2026-02-09 09:00,Coach Albright,Academic Planning,Cancelled,Spring 2026
+NAV-5234,147824,Sofia Ortega,2026-02-04 10:30,Coach Yoon,Financial Aid Referral,Showed,202610
+NAV-5235,389926,Quinn Silva,2026-03-20 16:30,Coach Mendez,Time Management,Showed,202610
+NAV-5236,A00389926,Quinn Silva,2026-04-27 10:30,Coach Mendez,Time Management,Showed,SP26
+NAV-5237,A00106206,Marco Lindqvist,2026-04-17 09:30,Coach Mendez,Probation Check-in,No-Show,Spring 2026
+NAV-5238,A00106206,Marco Lindqvist,2026-02-26 16:30,Coach Mendez,Major Exploration,completed,202610
+NAV-5239,106206,Marco Lindqvist,2026-03-20 11:30,Coach Mendez,Financial Aid Referral,Completed,Spring 2026
+NAV-5240,95991,Paige Iverson,2026-01-23 12:00,Coach Albright,Time Management,Cancelled,Spring 2026
+NAV-5241,95991,Paige Iverson,2026-04-22 11:00,Coach Yoon,Study Skills,completed,SP26
+NAV-5242,A00095991,Paige Iverson,2026-02-06 09:00,Coach Yoon,Academic Planning,Completed,202610
+NAV-5243,268543,Theo Yilmaz,2026-10-16 10:30,Coach Yoon,Probation Check-in,Completed,202640
+NAV-5244,268543,Theo Yilmaz,2026-09-11 13:30,Coach Albright,Financial Aid Referral,Completed,Fall 2026
+NAV-5245,21307,Reza Patel,2026-09-23 10:00,Coach Yoon,Academic Planning,completed,Fall 2026
+NAV-5246,A00021307,Reza Patel,2026-11-19 16:30,Coach Yoon,Study Skills,Canceled,Fall 2026
+NAV-5247,576952,Zane Dawson,2026-09-15 14:00,Coach Yoon,Study Skills,No-Show,Fall 2026
+NAV-5248,576952,Zane Dawson,2026-09-18 11:30,Coach Mendez,Financial Aid Referral,Completed,202640
+NAV-5249,A00576952,Zane Dawson,2026-09-14 10:00,Coach Albright,Study Skills,Completed,Fall 2026
+NAV-5250,A00648307,Alex Ibrahim,2026-09-09 11:00,Coach Albright,Probation Check-in,Completed,Fall 2026
+NAV-5251,648307,Alex Ibrahim,2026-09-28 13:00,Coach Yoon,Major Exploration,Showed,Fall 2026
+NAV-5252,A00778529,Lena Okafor,2026-11-18 13:30,Coach Yoon,Financial Aid Referral,Completed,FA26
+NAV-5253,778529,Lena Okafor,2026-10-16 10:30,Coach Rivers,Time Management,completed,Fall 2026
+NAV-5254,778529,Lena Okafor,2026-10-12 13:30,Coach Yoon,Time Management,Completed,202640
+NAV-5255,366720,Owen Ibrahim,2026-11-13 11:00,Coach Mendez,Major Exploration,Canceled,FA26
+NAV-5256,A00366720,Owen Ibrahim,2026-10-30 09:00,Coach Mendez,Probation Check-in,No-Show,Fall 2026
+NAV-5257,649736,Tara Kowalski,2026-09-04 10:00,Coach Yoon,Time Management,completed,202640
+NAV-5258,649736,Tara Kowalski,2026-09-25 09:30,Coach Albright,Academic Planning,Showed,Fall 2026
+NAV-5259,559764,Rosa Garcia,2026-09-18 15:00,Coach Rivers,Probation Check-in,Completed,Fall 2026
+NAV-5260,559764,Rosa Garcia,2026-11-12 13:30,Coach Albright,Major Exploration,completed,FA26
+NAV-5261,559764,Rosa Garcia,2026-10-09 10:00,Coach Rivers,Study Skills,Showed,FA26
+NAV-5262,806987,Reza Banerjee,2026-09-09 15:30,Coach Mendez,Major Exploration,No Show,202640
+NAV-5263,A00806987,Reza Banerjee,2026-11-17 13:30,Coach Mendez,Probation Check-in,Showed,FA26
+NAV-5264,A00700908,Yara Banerjee,2026-09-25 10:30,Coach Mendez,Probation Check-in,completed,202640
+NAV-5265,298333,Owen Quintero,2026-09-16 16:00,Coach Mendez,Study Skills,No Show,202640
+NAV-5266,298333,Owen Quintero,2026-10-01 13:00,Coach Mendez,Academic Planning,Completed,Fall 2026
+NAV-5267,153573,Isla Yilmaz,2026-10-23 10:00,Coach Albright,Financial Aid Referral,Completed,Fall 2026
+NAV-5268,539020,Owen Ibrahim,2026-09-18 09:30,Coach Mendez,Academic Planning,Canceled,202640
+NAV-5269,A00539020,Owen Ibrahim,2026-09-01 16:30,Coach Albright,Probation Check-in,completed,202640
+NAV-5270,584604,Ana Brennan,2026-09-17 11:30,Coach Mendez,Time Management,Completed,202640
+NAV-5271,584604,Ana Brennan,2026-11-04 10:00,Coach Mendez,Academic Planning,completed,202640
+NAV-5272,A00584604,Ana Brennan,2026-09-25 12:00,Coach Rivers,Financial Aid Referral,Completed,FA26
+NAV-5273,752680,Priya Zimmerman,2026-09-02 09:00,Coach Yoon,Study Skills,Showed,Fall 2026
+NAV-5274,752680,Priya Zimmerman,2026-10-30 11:30,Coach Rivers,Academic Planning,completed,Fall 2026
+NAV-5275,54358,Will Petrov,2026-10-30 13:00,Coach Yoon,Major Exploration,Showed,202640
+NAV-5276,54358,Will Petrov,2026-09-02 16:30,Coach Yoon,Probation Check-in,Completed,FA26
+NAV-5277,54358,Will Petrov,2026-09-25 12:00,Coach Yoon,Major Exploration,Completed,Fall 2026
+NAV-5278,508406,Carla Whitfield,2026-10-05 10:30,Coach Mendez,Financial Aid Referral,Showed,FA26
+NAV-5279,508406,Carla Whitfield,2026-09-30 12:00,Coach Rivers,Major Exploration,Showed,202640
+NAV-5280,A00508406,Carla Whitfield,2026-10-15 11:30,Coach Albright,Probation Check-in,Showed,FA26
+NAV-5281,143695,Jamal Huang,2026-10-05 14:00,Coach Yoon,Financial Aid Referral,Showed,202640
+NAV-5282,472930,Owen Jovanovic,2026-10-30 12:00,Coach Rivers,Time Management,completed,FA26
+NAV-5283,472930,Owen Jovanovic,2026-09-22 09:00,Coach Mendez,Financial Aid Referral,Canceled,Fall 2026
+NAV-5284,A00538915,Hiro Castillo,2026-09-11 14:30,Coach Rivers,Time Management,Completed,202640
+NAV-5285,538915,Hiro Castillo,2026-11-16 14:30,Coach Yoon,Academic Planning,Showed,Fall 2026
+NAV-5286,538915,Hiro Castillo,2026-09-21 12:00,Coach Yoon,Financial Aid Referral,Showed,Fall 2026
+NAV-5287,800654,Xavier Mbeki,2026-11-06 09:30,Coach Mendez,Major Exploration,Completed,Fall 2026
+NAV-5288,A00437233,Gabe Brennan,2026-11-20 16:00,Coach Yoon,Academic Planning,completed,FA26
+NAV-5289,736902,Priya Vasquez,2026-09-11 10:30,Coach Rivers,Academic Planning,Cancelled,FA26
+NAV-5290,736902,Priya Vasquez,2026-09-10 14:00,Coach Rivers,Financial Aid Referral,Cancelled,Fall 2026
+NAV-5291,736902,Priya Vasquez,2026-09-04 09:00,Coach Rivers,Financial Aid Referral,completed,Fall 2026
+NAV-5292,A00755140,Omar Garcia,2026-09-25 10:00,Coach Albright,Study Skills,Cancelled,Fall 2026
+NAV-5293,A00755140,Omar Garcia,2026-10-09 15:00,Coach Mendez,Academic Planning,completed,Fall 2026
+NAV-5294,A00732241,Omar Ellison,2026-11-24 14:00,Coach Rivers,Academic Planning,No Show,FA26
+NAV-5295,242586,Isla Vasquez,2026-10-09 14:00,Coach Albright,Major Exploration,completed,202640
+NAV-5296,242586,Isla Vasquez,2026-09-09 13:00,Coach Rivers,Probation Check-in,Showed,Fall 2026
+NAV-5297,731107,Paige Gutierrez,2026-10-27 09:30,Coach Mendez,Probation Check-in,No-Show,Fall 2026
+NAV-5298,731107,Paige Gutierrez,2026-08-31 14:00,Coach Yoon,Academic Planning,Completed,Fall 2026
+NAV-5299,931810,Zoe Jensen,2026-09-04 14:30,Coach Rivers,Probation Check-in,Showed,FA26
+NAV-5300,931810,Zoe Jensen,2026-09-11 12:30,Coach Mendez,Time Management,Completed,Fall 2026
+NAV-5301,501154,Ivan Patel,2026-09-22 14:00,Coach Mendez,Major Exploration,Showed,Fall 2026
+NAV-5302,501154,Ivan Patel,2026-10-02 09:00,Coach Yoon,Probation Check-in,Completed,Fall 2026
+NAV-5303,956980,Lena Underwood,2026-11-05 15:30,Coach Mendez,Academic Planning,No-Show,Fall 2026
+NAV-5304,170088,Gabe Takahashi,2026-10-01 13:00,Coach Albright,Time Management,Canceled,202640
+NAV-5305,466711,Will Garcia,2026-09-22 11:30,Coach Mendez,Major Exploration,Showed,202640
+NAV-5306,A00466711,Will Garcia,2026-11-10 15:30,Coach Mendez,Financial Aid Referral,completed,FA26
+NAV-5307,522799,Luis Garcia,2026-09-14 15:30,Coach Yoon,Major Exploration,completed,202640
+NAV-5308,522799,Luis Garcia,2026-11-17 13:30,Coach Yoon,Academic Planning,Canceled,202640
+NAV-5309,967662,Dana Quintero,2026-09-09 11:00,Coach Rivers,Probation Check-in,Completed,202640
+NAV-5310,967662,Dana Quintero,2026-09-24 16:00,Coach Mendez,Probation Check-in,completed,Fall 2026
+NAV-5311,736400,Eli Kim,2026-11-12 11:30,Coach Mendez,Study Skills,No Show,Fall 2026
+NAV-5312,A00736400,Eli Kim,2026-09-21 13:00,Coach Albright,Major Exploration,completed,Fall 2026
+NAV-5313,833020,Zane Vasquez,2026-11-09 13:30,Coach Yoon,Probation Check-in,completed,Fall 2026
+NAV-5314,A00833020,Zane Vasquez,2026-11-05 15:00,Coach Mendez,Major Exploration,Completed,FA26
+NAV-5315,A00833020,Zane Vasquez,2026-09-24 16:00,Coach Rivers,Study Skills,Showed,FA26
+NAV-5316,190365,Tara Chowdhury,2026-11-06 14:00,Coach Mendez,Major Exploration,completed,Fall 2026
+NAV-5317,190365,Tara Chowdhury,2026-09-18 13:30,Coach Mendez,Probation Check-in,Cancelled,Fall 2026
+NAV-5318,40167,Quinn Garcia,2026-11-06 13:30,Coach Mendez,Time Management,No Show,FA26
+NAV-5319,A00612418,Grace Kim,2026-09-21 11:30,Coach Mendez,Probation Check-in,No-Show,Fall 2026
+NAV-5320,791797,Kofi Nakamura,2026-09-03 15:00,Coach Mendez,Probation Check-in,Showed,Fall 2026
+NAV-5321,A00529265,Gabe Holloway,2026-11-12 11:30,Coach Mendez,Time Management,No Show,Fall 2026
+NAV-5322,641776,Lena Fischer,2026-09-25 11:00,Coach Albright,Probation Check-in,Cancelled,Fall 2026
+NAV-5323,389926,Quinn Silva,2026-11-16 16:30,Coach Albright,Financial Aid Referral,completed,Fall 2026
+NAV-5324,A00389926,Quinn Silva,2026-10-09 15:30,Coach Albright,Time Management,Showed,Fall 2026
+NAV-5325,559650,Caleb Fontaine,2026-10-12 14:00,Coach Yoon,Study Skills,Completed,Fall 2026
+NAV-5326,559650,Caleb Fontaine,2026-10-02 15:30,Coach Albright,Study Skills,completed,FA26
+NAV-5327,954178,Bianca Kim,2026-11-09 15:30,Coach Mendez,Financial Aid Referral,completed,Fall 2026
+NAV-5328,954178,Bianca Kim,2026-09-11 11:30,Coach Rivers,Probation Check-in,Completed,Fall 2026
+NAV-99901,N/A,Owen Yilmaz,2025-11-17 13:30,Coach Yoon,Time Management,completed,202540
+NAV-99902,429407,Owen Yilmaz,2025-11-07 13:30,Coach Rivers,Study Skills,Rescheduled,Fall 2025
