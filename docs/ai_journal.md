@@ -105,11 +105,23 @@
 **Result:** Revised.
 **My reflection:** _…_
 
+## Entry 10 — Final check, GitHub repo, ERD image, and slide deck ✱ corrected AI output
+**Date:** 2026-12-07
+**Task:** Check the project against the brief, make the first commit and a GitHub repository, and build the narrated PowerPoint using real screenshots of the app.
+**Prompt summary:** "Look over the program to ensure that everything has been completed", then "make the first commit and create the GitHub repo. Build the PowerPoint… include screenshots from the program."
+**AI output:** A requirement-by-requirement audit (all code requirements met; missing: commits, ERD image, deck, my reflections); a private GitHub repo with the first commit; 22 app screenshots taken with a scripted browser; `scripts/make_erd.py` and `docs/erd.png`; a 15-slide deck with speaker notes and a demo script.
+**Problem found:** In the screenshots, the RFID demo card from the README (`04:A1:B2:C3:D4:E5:F6`) belonged to a student with **no enrollments and no service contacts**, so the participation summary was empty. The generator gave the memorable UID to whichever active card came first in the file.
+**Correction:** The generator now assigns the demo UID to the first student who used tutoring, coaching, *and* a workshop (it uses no random draws, so the rest of the data is unchanged; only two card rows differ). A new test, `test_demo_cards_are_meaningful`, fails on the old data and passes on the new. Tests: 131 passed.
+**Second problem found:** While re-taking a screenshot, the Home page showed `sqlite3.OperationalError: disk I/O error`. Rebuilding the database from the command line (`scripts/init_db.py`) while the app was running swapped in a new file, but the app kept its cached connection to the old, replaced one. (The in-app *Run import* button already reset the connection.) **Fix:** the cached connection is now keyed on the database file's inode, so a swapped-in file gets a fresh connection. Checked by rebuilding from the command line with the app open, then reloading: no error. *Run import* in the app still works.
+**Also:** the ERD image is drawn from the database's own `PRAGMA` metadata rather than typed by hand, so it can't drift from the schema. The slide chart was rebuilt from shapes after the native chart didn't render in Keynote.
+**Result:** Revised.
+**My reflection:** _…_
+
 ---
 
 ## How I evaluated AI output (summary for the presentation)
 1. **Against the brief** — every requirement mapped to a file and a page (README table).
-2. **Automated tests** — 130 tests; report expectations computed by hand *before* comparing to the SQL output.
+2. **Automated tests** — 131 tests; report expectations computed by hand *before* comparing to the SQL output.
 3. **Data sanity queries** — distribution checks on the generated data (caught the 87 % tutoring rate).
 4. **Visual inspection** — screenshots of every page (caught label and layout defects).
 5. **Reading the code** — e.g. the f-string that would break on Python 3.11.

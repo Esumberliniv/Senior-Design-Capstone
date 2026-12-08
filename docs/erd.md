@@ -1,6 +1,12 @@
 # Entity-Relationship Diagram
 
-Source of truth: [`src/ssa/schema.sql`](../src/ssa/schema.sql). GitHub and VS Code (Markdown Mermaid extension) render the diagram below.
+Source of truth: [`src/ssa/schema.sql`](../src/ssa/schema.sql).
+
+![ERD](erd.png)
+
+`erd.png` is generated from the live database by `python scripts/make_erd.py` (needs Graphviz `dot`), so it always matches the schema: table headers are coloured by area (reference, academics, people, services, identification, import audit), and each foreign key is drawn from the parent table to the crow's foot on the child table.
+
+The Mermaid version below also renders on GitHub and in VS Code (Markdown Mermaid extension) and adds relationship labels.
 
 ```mermaid
 erDiagram

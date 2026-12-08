@@ -1,11 +1,11 @@
 # Testing
 
-Run everything with `pytest` from the project root. Last run: **2026-11-27 — 130 passed, 0 failed** (Python 3.13.11, Streamlit 1.67, pandas 3.1, Plotly 7.2, pytest 9.2).
+Run everything with `pytest` from the project root. Last run: **2026-12-07 — 131 passed, 0 failed** (Python 3.13.11, Streamlit 1.67, pandas 3.1, Plotly 7.2, pytest 9.2).
 
 | File | Tests | What it checks |
 |---|---:|---|
 | `tests/test_standardize.py` | 80 | Every normalization rule, including messy and invalid input |
-| `tests/test_etl.py` | 13 | The full import pipeline over the generated source files |
+| `tests/test_etl.py` | 14 | The full import pipeline over the generated source files |
 | `tests/test_reports.py` | 29 | Every report against answers worked out by hand |
 | `tests/test_rfid.py` | 8 | Card lookup, check-in, duplicate guard, scan audit |
 
@@ -24,7 +24,7 @@ Parameterized cases for each function in `src/ssa/standardize.py`. Examples:
 | `normalize_duration` | `1:15` → 75; `1.5 hrs` → 90; `45 min` → 45 |
 | `normalize_card_uid` | `04:a2:3f:…` and `04 A2 3F …` → `04A23F…`; wrong length / non-hex → rejected |
 
-## 2. Integration tests: import pipeline (13)
+## 2. Integration tests: import pipeline (14)
 
 Runs `run_pipeline()` into a temporary database.
 
@@ -40,6 +40,7 @@ Runs `run_pipeline()` into a temporary database.
 | `test_crn_reused_across_terms` | Confirms CRNs repeat across terms (why `(term, crn)` is the key) |
 | `test_in_progress_term_has_no_final_grades` | Fall 2026 has no final grades |
 | `test_one_active_card_per_student` | Card constraint holds |
+| `test_demo_cards_are_meaningful` | The README's active demo card belongs to a student who used tutoring, coaching, and a workshop; the lost demo card is stored as lost |
 | `test_pipeline_is_repeatable` | Two runs give identical counts |
 | `test_bad_rows_are_logged_not_fatal` | Rows that used to crash the import (duplicate student, unknown class level, duplicate EAB appointment, second active card) are rejected and logged; the rest loads; the appointment date (not the typed term label) decides the term |
 | `test_failed_build_keeps_existing_database` | If an import fails, the existing database is untouched |

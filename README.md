@@ -13,7 +13,7 @@ python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\
 pip install -r requirements.txt   # also installs src/ssa as an editable package
 python scripts/init_db.py          # builds data/student_success.db from data/raw/
 streamlit run app/Home.py          # opens http://localhost:8501
-pytest                             # 130 tests
+pytest                             # 131 tests
 ```
 
 **GitHub Codespaces:** open the repo in a Codespace. The dev container installs requirements and builds the database automatically; then run `streamlit run app/Home.py` and open the forwarded port 8501.
@@ -29,10 +29,11 @@ pytest                             # 130 tests
 | ≥ 5 SQL reports | 8 reports in `src/ssa/reports.py`; **Reports** page (each shows its SQL) |
 | Dashboard: report selection, filtering, ≥ 2 visualizations | **Reports** page (8 reports, 7 charts) and **Visualizations** page (5 charts, shared filters) |
 | Fictional RFID/NFC identification | `src/ssa/rfid.py`; **RFID Check-In** page |
-| Schema / init scripts, ERD | `src/ssa/schema.sql`, `scripts/init_db.py`, [`docs/erd.md`](docs/erd.md) |
+| Schema / init scripts, ERD | `src/ssa/schema.sql`, `scripts/init_db.py`, [`docs/erd.png`](docs/erd.png) (from `scripts/make_erd.py`), [`docs/erd.md`](docs/erd.md) |
 | Testing | `tests/` (pytest), [`docs/testing.md`](docs/testing.md) |
 | Limitations | [`docs/limitations.md`](docs/limitations.md) |
 | AI Development Journal | [`docs/ai_journal.md`](docs/ai_journal.md) |
+| Narrated presentation | [`presentation/Student_Success_Capstone.pptx`](presentation/Student_Success_Capstone.pptx) (speaker notes hold the narration), [`presentation/demo_script.md`](presentation/demo_script.md) |
 
 ## Project layout
 
@@ -49,9 +50,11 @@ src/ssa/
   generate_data.py       creates the fictional source exports (seed 493)
 scripts/
   init_db.py             schema + import → data/student_success.db
+  make_erd.py            renders docs/erd.png from the live schema (needs Graphviz)
 data/raw/                fictional source files (CSV / XLSX)
 tests/                   unit, integration, report, and RFID tests
-docs/                    standards, ERD, testing, limitations, AI journal
+docs/                    standards, ERD, testing, limitations, AI journal, app screenshots
+presentation/            slide deck, demo script, artwork
 ```
 
 ## Source systems (all fictional)
