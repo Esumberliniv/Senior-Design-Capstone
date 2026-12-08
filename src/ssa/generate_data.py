@@ -179,8 +179,7 @@ def make_cards(rng: random.Random, students: list[dict]) -> list[dict]:
         if rng.random() < 0.06:         # this student lost a card and was issued a new one
             cards.append({"Card UID": card_uid(rng), "Banner ID": st["SPRIDEN_ID"], "Issued": "08/18/2025", "Card Status": "LOST"})
         cards.append({"Card UID": card_uid(rng), "Banner ID": st["SPRIDEN_ID"], "Issued": "08/20/2025", "Card Status": "ACTIVE"})
-    # memorable UIDs for the demo (listed in the README)
-    next(c for c in cards if c["Card Status"] == "ACTIVE")["Card UID"] = DEMO_ACTIVE_CARD
+    # memorable UID for the lost-card demo (listed in the README); the active demo card is set in main()
     next(c for c in cards if c["Card Status"] == "LOST")["Card UID"] = DEMO_LOST_CARD
     cards.append({"Card UID": "04:ZZ:00:11", "Banner ID": students[1]["SPRIDEN_ID"],    # DIRTY: malformed UID
                   "Issued": "08/20/2025", "Card Status": "ACTIVE"})
@@ -341,6 +340,19 @@ def make_workshops(rng, enrolled_by_term) -> tuple[list[dict], list[dict]]:
     return schedule, signins
 
 
+# ----------------------------------------------------------------------------- demo card
+def assign_demo_card(cards, students, wco, tcom, coaching, signins) -> None:
+    """Give the memorable active demo UID to the first student who used tutoring, coaching, and
+    a workshop, so the RFID participation summary has something to show. Uses no random draws."""
+    tutored = {r["Client Email"].lower() for r in wco} | {r["student_email"].lower() for r in tcom}
+    coached = {r["Student ID"] for r in coaching}
+    attended = {r["Email"].lower() for r in signins}
+    demo = next(st for st in students
+                if st["EMAIL"] in tutored and st["EMAIL"] in attended
+                and ({st["SPRIDEN_ID"], st["SPRIDEN_ID"][1:].lstrip("0")} & coached))
+    next(c for c in cards if c["Banner ID"] == demo["SPRIDEN_ID"] and c["Card Status"] == "ACTIVE")["Card UID"] = DEMO_ACTIVE_CARD
+
+
 # ----------------------------------------------------------------------------- main
 def main() -> None:
     rng = random.Random(SEED)
@@ -358,6 +370,7 @@ def main() -> None:
 
     coaching = make_coaching(rng, enrolled_by_term)
     schedule, signins = make_workshops(rng, enrolled_by_term)
+    assign_demo_card(cards, students, wco, tcom, coaching, signins)
 
     files = {
         "banner_terms.csv": [{"STVTERM_CODE": t.code, "STVTERM_DESC": t.desc, "START_DATE": t.start.isoformat(),

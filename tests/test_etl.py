@@ -78,6 +78,17 @@ def test_one_active_card_per_student(pipeline_db):
     assert scalar(conn, "SELECT MAX(n) FROM (SELECT COUNT(*) n FROM id_card WHERE status='active' GROUP BY student_id)") == 1
 
 
+def test_demo_cards_are_meaningful(pipeline_db):
+    """The README's demo cards must show something: the active card belongs to a student who used
+    tutoring, coaching and a workshop; the lost card is stored as lost."""
+    conn, _ = pipeline_db
+    active = conn.execute("SELECT student_id, status FROM id_card WHERE card_uid = '04A1B2C3D4E5F6'").fetchone()
+    assert active is not None and active[1] == "active"
+    services = scalar(conn, "SELECT COUNT(DISTINCT service_type) FROM v_service_contact WHERE student_id = ?", (active[0],))
+    assert services == 3
+    assert scalar(conn, "SELECT status FROM id_card WHERE card_uid = '04DEADBEEF0001'") == "lost"
+
+
 def test_pipeline_is_repeatable(tmp_path, pipeline_db):
     conn, first = pipeline_db
     from ssa.db import get_connection

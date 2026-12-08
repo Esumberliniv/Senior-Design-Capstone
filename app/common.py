@@ -19,12 +19,23 @@ def setup_page(title: str, icon: str = "📊") -> None:
     st.set_page_config(page_title=f"{title} · Student Success Analytics", page_icon=icon, layout="wide")
 
 
-@st.cache_resource
+@st.cache_resource(max_entries=1)
+def _connect(db_file_id: int):
+    return get_connection(DB_PATH)
+
+
 def conn():
-    """One shared connection; builds the database on first run if it doesn't exist."""
+    """One shared connection; builds the database on first run if it doesn't exist.
+
+    The cache is keyed on the database file's inode. A rebuild swaps in a new file (new inode),
+    so a rebuild from the command line (scripts/init_db.py) while the app is running gets a
+    fresh connection instead of a "disk I/O error" from the replaced file."""
     if not DB_PATH.exists():
         build_database()
-    return get_connection(DB_PATH)
+    return _connect(DB_PATH.stat().st_ino)
+
+
+conn.clear = _connect.clear     # Data Import page calls conn.clear() after rebuilding
 
 
 def footer() -> None:
