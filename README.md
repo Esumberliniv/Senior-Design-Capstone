@@ -33,7 +33,7 @@ pytest                             # 131 tests
 | Testing | `tests/` (pytest), [`docs/testing.md`](docs/testing.md) |
 | Limitations | [`docs/limitations.md`](docs/limitations.md) |
 | AI Development Journal | [`docs/ai_journal.md`](docs/ai_journal.md) |
-| Narrated presentation | [`presentation/Student_Success_Capstone.pptx`](presentation/Student_Success_Capstone.pptx) (speaker notes hold the narration), [`presentation/demo_script.md`](presentation/demo_script.md) |
+| Narrated presentation | Submitted separately (slide deck with embedded demo recording) |
 
 ## Project layout
 
@@ -54,7 +54,6 @@ scripts/
 data/raw/                fictional source files (CSV / XLSX)
 tests/                   unit, integration, report, and RFID tests
 docs/                    standards, ERD, testing, limitations, AI journal, app screenshots
-presentation/            slide deck, demo script, artwork
 ```
 
 ## Source systems (all fictional)
