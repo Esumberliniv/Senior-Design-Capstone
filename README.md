@@ -16,7 +16,7 @@ streamlit run app/Home.py          # opens http://localhost:8501
 pytest                             # 131 tests
 ```
 
-**GitHub Codespaces:** open the repo in a Codespace. The dev container installs requirements and builds the database automatically; then run `streamlit run app/Home.py` and open the forwarded port 8501.
+**GitHub Codespaces:** open the repo in a Codespace (Code → Codespaces → Create codespace on main). The dev container installs the requirements, builds the database, and starts the app; it opens in a preview tab on port 8501 (or open it from the **Ports** tab). If you stop it, restart with `streamlit run app/Home.py`.
 
 `python scripts/init_db.py --regen` regenerates the fictional source files first (seeded, so output is identical each run).
 
