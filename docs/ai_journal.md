@@ -117,16 +117,7 @@
 **Result:** Revised.
 **My reflection:** _…_
 
-## Entry 11 — Screen recording of the demo
-**Date:** 2026-12-09
-**Task:** Record the ≥5-minute demonstration for slide 6 so I can narrate over it.
-**Prompt summary:** "In my PowerPoint, I have a recorded demonstration. Are you able to do that for me so I can just speak to it once I do my narration?"
-**AI output:** `scripts/record_demo.py`, which follows `presentation/demo_script.md` step by step in a scripted Chrome window (visible cursor, a small corner label naming the brief item on screen) and writes `presentation/demo_recording.mp4` (5 min 46 s, no audio), plus `presentation/demo_cues.md`, a timestamped cue sheet for narration. Then, at my request, the video was embedded on the demo slide of the deck and a "Problem statement" slide was added after the title slide (who it affects, what it costs today, goal, scope). The first render showed the Goal card's text running out of its box; the card was enlarged and the wording shortened.
-**Problems found while checking it:** The first run failed because this Streamlit version draws drop-down menus and radio buttons differently from what the script expected (fixed the selectors). The first full video was 6 min 36 s, which with the slides would go over 12 minutes, so the pauses were shortened. Streamlit's "Deploy" button was hidden, and the video was re-encoded to the standard color range so Keynote/QuickTime play it reliably. Frames from each section were inspected to confirm the right pages, filters, and RFID results appear.
-**Result:** Accepted after revision. The deck, video, cue sheet, and recording script are submitted separately and are no longer kept in this repository.
-**My reflection:** _…_
 
----
 
 ## How I evaluated AI output (summary for the presentation)
 1. **Against the brief** — every requirement mapped to a file and a page (README table).
